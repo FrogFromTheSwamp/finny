@@ -79,6 +79,12 @@ def seed_lessons(session: Session, competency_ids: set[str]) -> tuple[int, int]:
             if task["competency"] not in competency_ids:
                 raise ValueError(f"Задание {task['id']}: неизвестная компетенция {task['competency']}")
 
+            purpose = task["scenario"].get("purpose", "lesson")
+            if purpose not in ("lesson", "practice_only"):
+                raise ValueError(f"Задание {key}: неизвестное назначение {purpose!r}")
+            if purpose == "practice_only" and task.get("step") not in ("swipe", "practice"):
+                raise ValueError(f"Задание {key}: practice_only допустимо только для swipe и practice")
+
             existing = session.get(Task, key)
             if existing is None:
                 session.add(

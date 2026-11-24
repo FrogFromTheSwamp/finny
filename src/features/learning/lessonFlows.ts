@@ -109,13 +109,14 @@ export type SavingsChoiceId = (typeof savingsChoices)[number]['id'];
 type CatalogTask = {
   id: string;
   step: string;
-  scenario: { question?: string; expected?: unknown; text?: string };
+  scenario: { purpose?: string; question?: string; expected?: unknown; text?: string };
   feedback?: { ok: string; bad: string };
   hint?: string;
 };
 
 function catalogTasks(lessonId: string): CatalogTask[] {
-  return catalog.lessons.find(lesson => lesson.id === lessonId)!.tasks;
+  return catalog.lessons.find(lesson => lesson.id === lessonId)!.tasks
+    .filter(task => (task as CatalogTask).scenario.purpose !== 'practice_only');
 }
 
 function cardsFor(lessonId: string): SwipeCard[] {

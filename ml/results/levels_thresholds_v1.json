@@ -1,0 +1,3972 @@
+{
+  "method": {
+    "unit": "ребёнок × навык × местный день, UTC+3; состояние после шагов, перенос в дни без ответов",
+    "H": "Относительно распределения симулятора: верхняя пятая часть обучающих дней, квантиль 0,8 (lower). Пороги подлежат пересмотру по данным пилота.",
+    "T_conf": "Минимум сетки 0,50…0,95 (шаг 0,05), точность ≥ 0,80 и полнота ≥ 0,30.",
+    "T_pre": "На навыках-предпосылках цель — квантиль 0,60 (lower) их обучающих дней. Минимум той же сетки строго ниже T_conf, точность ≥ 0,75 и полнота ≥ 0,50.",
+    "minimum": "3 первых ответа, при errors_raise_mastery — 5. Предок с числом ответов меньше минимума считается «не освоен».",
+    "bootstrap": "Процентильный 95% ДИ, 2000 выборок детей с возвращением, seed 2026. Параметры и цели фиксированы. Отбор по точечным оценкам.",
+    "recall": "Знаменатель — все высокие дни в соответствующей группе, включая недостаточную историю."
+  },
+  "events_sha256": "d5de0d2df5baf7ac088818e29dd338c1408ec22cc4d02d414e12c814c7bf7b3c",
+  "split": {
+    "train": [
+      "019c2450-baf1-48bd-9292-5bd1646838d0",
+      "031e1500-4895-4fac-a5a9-2a3e7b4ca6af",
+      "043cb222-123c-42c4-82ee-97395b3876bf",
+      "04422e5b-341a-4eb3-bb2b-c1bcfa69dd4d",
+      "04a11b91-fd94-4a54-8494-3588f996f888",
+      "05b8eb39-a25a-428a-bd4b-68a30b498634",
+      "09116adf-6164-4d0f-9748-d7c5ebae62b0",
+      "0f2c138c-9d82-4887-b5bb-ab37c895e2c3",
+      "0f3cecf4-808e-40fe-acfd-7c714b5ed9d6",
+      "107c03a7-8786-4ff0-96d4-faf46d80c397",
+      "1214c2ae-e906-474d-8d3a-c9f4e901e5a0",
+      "1273fd0d-7a55-460c-a759-9f80f720272f",
+      "15d461ff-d30a-4ec6-b4cc-df1c05b2bd5b",
+      "169f67cd-9caa-4fae-acaf-f1308803997d",
+      "19a70fa6-fced-4cf7-80d4-373d066321a3",
+      "1a090c30-adc6-409e-9121-2436346781ca",
+      "1c75243a-b364-467c-8d22-fd63f7120d51",
+      "1e20857a-ebd9-4745-849f-4f99ac71e45d",
+      "1e3074e3-5b7b-46a0-aa95-bcf850fb96e5",
+      "21072e39-d9db-4a7d-9abf-458e693c3e29",
+      "2266cbab-8249-42ab-86c3-427d594d8e39",
+      "22741fff-6525-4fb7-8c11-88fd2f47229d",
+      "2320954a-b2f9-43c7-92ca-fa26c999c892",
+      "23e3c714-0229-44e5-b354-576560bf2581",
+      "2566d843-85ca-425d-afe9-0c98a5fa1d08",
+      "2b077274-f80c-4ac6-be5c-20bf3641e08c",
+      "2e5689c1-07b8-4599-a151-6005722b034b",
+      "2ec901d3-7363-433e-b8e9-90a0a187c5de",
+      "2ecf2838-7ead-412f-8a48-c387ad44cc3f",
+      "2fe55460-ab6c-4242-8d51-5e9ba86d7557",
+      "309f8e3a-44ad-47a4-8918-43731df541cc",
+      "30b17fa1-b9f2-4e4a-90ff-d85c0a944f26",
+      "31419083-b7bf-4054-860e-7920315357cb",
+      "33d81a0c-fa53-413d-9c7b-02a9cc42f534",
+      "34a29836-cb7c-4377-bba8-2ec9b497059b",
+      "35cc064a-8957-44d2-88ee-66c7a45c40a7",
+      "37c4327d-f821-41ba-8bbe-207999762208",
+      "3becd25f-6f8b-4288-8d69-69c654cd8e4e",
+      "3e3fe051-b7ef-40ca-b747-1bacf8f76380",
+      "3ec798d0-e1ce-4b4d-b72c-88f255b5ca09",
+      "40a8518f-20b9-4fef-9fd7-dd23105f5c6b",
+      "4128d804-64a5-4059-82da-77e8ef013341",
+      "43bbfb3e-8f2f-4379-973c-6cef5d3266c3",
+      "46cef389-30e9-4a55-b07f-c39022bafc68",
+      "46efec71-299c-4902-bb7d-ba6bebabaf89",
+      "4780e182-844a-40bc-af4c-e2315d794da8",
+      "480c7893-af5c-4f94-8669-c828b2118eec",
+      "4854fa10-1b87-4a3c-9a73-41bfb0d4212c",
+      "48ec5c13-a6e9-4c18-bc05-1447be78bf6e",
+      "49099fed-e456-43ed-8281-07a18c79de72",
+      "490e56bd-34d4-4820-919d-14d753738ff3",
+      "4920f577-8586-4f09-aee0-eff74a62a631",
+      "49b6ca07-db25-4979-90ee-832c9711b7c5",
+      "49fcfec5-571f-4e5b-8923-03bb63deebe2",
+      "4bbd9928-d28b-478c-be75-4ba732318200",
+      "4d89dd50-1b68-4529-b220-6c0e6ad0cdce",
+      "51d964d9-6087-4ec9-bc23-a8f456bb1aa1",
+      "53d65aed-9c81-4aae-b8c3-bc4eb8be91d1",
+      "5597566a-929d-49de-ab1a-278aadcd0154",
+      "56f9fccf-5db5-476c-bf72-19277ee209d6",
+      "573b4f69-b849-477a-99a9-19351a9b3389",
+      "59450d70-e46e-47d8-acf6-bbe71d8a5c40",
+      "5b166c15-112b-49bb-a5fd-7c498c6b5fa0",
+      "5b937bb3-3525-4115-95c2-07d5b1379923",
+      "5c3e6433-dfdf-4406-8ec6-066ba72ef7d9",
+      "5ccb84d5-b191-4168-802b-dc4d82bc212b",
+      "5ec64721-22ce-4ca6-9fe8-1c7822b3c1d4",
+      "5f57bf2c-9ed4-4c19-bef0-e0eac4d5adaa",
+      "5fb37d4a-7763-4649-a4cc-b9099d8a075e",
+      "604d80e5-b6b0-46a0-adb4-5cf2aa9154e2",
+      "61d08d0f-a54b-4aed-937e-ef4b00dca6d2",
+      "6493a587-3700-48b1-bb4d-3e4efee21594",
+      "655b0f9c-e370-40ef-a554-211c025d2712",
+      "660cb855-5b62-4320-af8c-67ef51a1bcda",
+      "679ef4c8-35f9-4fac-bef8-53f2cb5520e3",
+      "6917405c-767b-42c6-96c1-c8a0fd611642",
+      "6b269c86-680e-48ad-9dd9-3b678d94ed7f",
+      "6bb73791-c929-477b-9837-89c982070d16",
+      "6cf0c6ab-04aa-44d3-9762-251993c603ec",
+      "6e35efd2-e60e-4653-a0f0-484520961b9b",
+      "6fcd525d-5189-431d-a7e5-9e9359359041",
+      "71c9dcc8-ffbb-4108-8ac4-1e384a406cb0",
+      "72500ccf-4db5-4562-8295-7f7388e458db",
+      "72ff0921-dcd0-412c-a895-a01de1c750af",
+      "745cdb68-8e76-4db7-a3f8-fe95d1617126",
+      "74b18501-567b-4b45-a9dc-f35fb6331432",
+      "753b67f9-55fa-4888-b2d3-766176f75453",
+      "76a7b7dd-b297-443d-beb2-e163ecf3791c",
+      "78a5e1bc-24dc-450e-af1d-cf654bb79f4d",
+      "799cedbb-4f4a-4125-9344-f83f517d70f0",
+      "7c273046-6441-4d98-8149-d98394247840",
+      "7e81d1a1-1e90-463b-aba6-548525be77e1",
+      "7eaac80f-d0e5-4308-b220-c9fb1e016029",
+      "7fdaf7ec-1f09-4267-8ae8-5bcd6644390d",
+      "80ba3319-6535-41a9-893e-39e9efd79811",
+      "82c15802-5d93-4793-a521-fec239d4318a",
+      "844b53c5-3947-43f6-9364-d79e129b8dc6",
+      "86696ac7-9bca-4ce9-a571-a51439556412",
+      "86d766ba-35d5-429b-9b7f-2f9e2aa6baaf",
+      "8764d753-9f33-49b4-a86f-fa44ddb67705",
+      "8832dd7e-2b71-454b-b762-d8300bce73d3",
+      "88496e60-425e-4d77-a3b7-e6f1a81ff200",
+      "89bf1687-dd6d-43a2-b331-6de97e58d7a6",
+      "8a25e7a8-24f8-49a1-be39-4d2f41afbb17",
+      "8c186238-007d-4d00-a4c6-0563c84910de",
+      "8f4bd6de-08d9-4fad-8a28-7c982b6a4791",
+      "8f7fec92-2ba7-481a-8753-0a2b72ae188f",
+      "9014d3f0-d2ff-4755-a56d-f110fc892663",
+      "902656fc-06e7-49f5-bdcd-79ab2c5afa7c",
+      "90d4f779-9e8d-49c9-a0b5-4f3b693f9dc9",
+      "9143863a-6588-4ea9-8324-132dc7f7c757",
+      "91d8e16b-9138-48c4-971c-89918f4b1b8f",
+      "973c12d7-bf70-4687-84d3-aabcca2dfa70",
+      "9a3903e9-3f60-4534-b609-acc6df654581",
+      "9a8a85ff-294b-4598-897e-4b7dc84743dd",
+      "9e2e3209-eb14-4eaa-85ef-d218d1faf1a8",
+      "9e88c4f4-fa7d-4982-b996-6f7c5035e423",
+      "9ecb5272-cf99-4bc8-900e-94dceca6c3a3",
+      "9f34548d-f174-49ab-bb75-60ef460a76fa",
+      "a260a022-3679-42fc-b41b-23e0b5fd3744",
+      "a2b7c8e1-c7c0-479b-95d0-befb047ac337",
+      "a4ea36c2-318f-4607-ba75-ac07be10cfd6",
+      "a70b72b0-aaef-4fe7-8f20-4f1ae00687bf",
+      "a81697a1-91c7-4f24-ae32-ded05acce448",
+      "a9ec6476-c290-4ed9-a383-ae23df30f084",
+      "abaa6592-3324-4297-97a4-eae45f92b9cc",
+      "ae12483c-7adf-499a-b860-e6eda2c93b41",
+      "ae546b7a-24ea-4a91-a6f0-835d50387076",
+      "af239057-bfd8-4f04-8cb7-3fcf80bc3a2a",
+      "b2454a6a-0598-463f-92d8-e82ed5fa3ae4",
+      "b5189cad-0d23-43d8-8d11-bfd6f34e99a5",
+      "b53a82c4-1d28-4a27-b964-0d99e171e33b",
+      "b63c64de-d9ee-4b27-9997-3bfe984c6e35",
+      "b8afe50c-6a1d-4a37-9d3c-123312528e08",
+      "ba68162b-2501-4f11-b001-91ac6559422b",
+      "baee7600-bedd-4e01-96cb-a72324ebb78c",
+      "be062f51-7af8-42f2-b0c6-e8d5495458c3",
+      "be6aaca2-a7cb-48b8-bff5-db3b3c031d66",
+      "c034f479-0157-40c7-af12-fbe3915bd87f",
+      "c2f4213a-1b30-4d0d-8374-4802ac39275d",
+      "c67136d4-8e51-41b1-a092-e58386eb47f7",
+      "c883ed32-f263-4fb1-8e6b-80cdd0f086d5",
+      "cb024def-8d42-49aa-9677-6fdd46a1ad81",
+      "cb408b3a-415c-4ef3-bcc9-be27f7268a04",
+      "cdac23ad-163c-49f5-a8a9-61162f840855",
+      "cdd2b2f3-83f5-400a-b481-e1d94ba0b50e",
+      "ce56e84f-6a87-45b5-aae2-61c4da0c11e2",
+      "ce6afd85-81d2-4bc1-8cdb-86cb9defe358",
+      "ce8d5f12-5b6e-42cf-85c9-e18a1af16fb0",
+      "cf21b1d5-4b1d-407e-a9c0-fdbd805aca18",
+      "cf3f39f0-3375-485b-967b-d88cb586dd76",
+      "d0139e71-b3b3-49a7-99a8-729d70db618f",
+      "d03f9b61-8c1d-4110-bc79-a2e751156f64",
+      "d2cf0355-b3b2-43f7-8ab9-1cd5ae26d9f6",
+      "d49ccb82-57b2-4139-871e-8feb40ad9e13",
+      "d53f480f-a539-435e-ad7b-56c0a60bd6a4",
+      "d6579609-0455-4d5c-989c-d4c10b2c49bb",
+      "d6abca5c-e51e-4ab7-a09e-c6bf436ddc44",
+      "d79320f8-b4f0-4abb-b821-f96152d1ac59",
+      "d7f2397f-7062-4ad3-9a74-37429fbeb9c7",
+      "d80c90d1-e478-48bf-8019-0da7d40c701f",
+      "d864fa1d-6c95-432d-84a1-a9dd404e6a59",
+      "dda350e1-8a3f-4d31-92be-69056b6dd920",
+      "dee9b523-29ce-424a-8caf-0b1c1798d15e",
+      "df171282-45ed-41a8-86cb-3bb4ab99b729",
+      "dfea4602-a08c-4569-b0d7-138d20525bad",
+      "e1c57c2f-74e7-4be2-80ad-bc7f9cc1467a",
+      "e68fc03d-a385-42a3-9592-996be23b4108",
+      "e7af5263-aba4-4dec-b541-4d1e8edaacf1",
+      "e82187f6-2fa8-49bb-994d-9579de6ba995",
+      "e8911474-3858-4841-ba0c-a670ff0ce95f",
+      "e9d8e2dd-c089-4ba3-8333-b4f73aeb69fb",
+      "ea50c212-a678-4fbf-a5f0-a40636129167",
+      "eb789f9d-d028-43a8-b908-f635413897bd",
+      "ebd4f9a2-1467-45d5-8b66-7ab35e54b276",
+      "ec89b374-094c-4a30-b74f-943aa14159ea",
+      "ee17f303-f275-42ce-8d13-5cc47196ed5d",
+      "eea7a1fa-c124-42ff-b806-03f07e094d34",
+      "ef90092d-d3f5-46a0-909b-66973e409284",
+      "f0686a1c-81da-45bd-b510-f3c49b810caa",
+      "f3121d71-0bcc-4f8c-bc60-546b23bb9101",
+      "f3ce18e5-f120-4cbe-930a-7da41fed1e70",
+      "f3d188d9-148e-4ceb-9125-c2186a326bb0",
+      "f4baff39-c99f-4ae1-8180-9001416dad4c",
+      "f7b1a90a-6067-4f3f-92dd-4d67a924dc1f",
+      "f7b48ff1-cc0d-40d8-96c0-98da03288e49",
+      "f878e18b-ccc4-4046-8913-77adb41428a8",
+      "f8d726bf-7991-4dce-b67f-4da58a2ade15",
+      "f90d29de-7e6f-48d7-be18-02ce42ec43b3",
+      "f9a62bf0-8b66-46e8-afdb-aa4978d9527b",
+      "fb03bbbe-2fa5-452c-a463-b00b8fb46356",
+      "fcf94003-7123-4fb5-8e85-c7fe2aa83777"
+    ],
+    "validation": [
+      "033f3201-8686-42a3-afb1-f8bd205ca64e",
+      "0a0fe9a9-fc7f-4c4f-8de3-908fc2af8cf4",
+      "0c7e8d3c-0676-49a1-8ea7-98328d9d503c",
+      "0dd25b27-9589-40a3-b3f1-3d3d953e4c98",
+      "14cd57aa-63ab-4fae-9c33-691b0e66c074",
+      "1973004c-ea9e-4e36-8a06-c3c2790c2a72",
+      "1a9e972e-288e-44e5-8597-b2d4940aee72",
+      "2405d268-6f39-4d5b-b78b-26e2ebbe42e7",
+      "259386f2-873b-4278-a587-1f3511c1f903",
+      "278dd645-ab1b-45cb-a9fc-0ad9c95cf517",
+      "38d09e21-65f1-4d8c-a6f6-a90a8116f9af",
+      "38d592ab-535b-4901-bae7-6e2565b7b211",
+      "3c5ee8c8-8b08-4adf-95bc-4c470eb83e96",
+      "3d05ff9d-8822-4879-8346-9c7dec207d08",
+      "3f4b71aa-3b23-451f-8573-bde73d60015f",
+      "3f6108f7-ca80-49fe-a941-5dc7e7e98f38",
+      "430f89ff-6119-4e1a-83a5-31372b94de62",
+      "43f53aaa-948d-4141-ab78-bbd922e646bc",
+      "492a53d7-d93b-4d48-b4c0-07f13544b923",
+      "4b8416fd-014a-4212-aa08-1c177f438dac",
+      "54ec29bc-23e8-4a4d-9163-b30ba187129a",
+      "5887fc96-7406-44b8-af1d-8099056119f1",
+      "5a459601-66b4-44a5-b666-0b4fee9d6be1",
+      "6271f18d-77fd-4bfd-9f98-f9257e501c86",
+      "679ad5a3-cc26-4843-b20d-713c8a10806f",
+      "6b11900b-e0a1-45ab-ac19-5a0a2f7f3ba4",
+      "6c9a32a7-cd20-4efa-a283-ddfc7754e853",
+      "6cbc9b76-8cbb-4744-92ab-a9cada7b6e5b",
+      "730fdd48-6471-4582-9657-ffed250f943d",
+      "75c19ee5-86a1-4769-84ef-ad20548d9e95",
+      "83a8fae5-9c80-4ccb-8337-3c259e28a71e",
+      "87fe276e-5808-4a06-a596-7021eeb93288",
+      "9d077d5c-737b-40dd-b567-6deef5ed119c",
+      "a1df92cf-c712-41ef-9c42-967231d3573c",
+      "b1dfd282-9ed3-4c06-8824-5209f79b0eae",
+      "b2fce600-70ca-4e7f-9590-e364503f5683",
+      "b754d816-2519-43ff-be32-1eb9f291c7ab",
+      "c01d60ea-98aa-462e-bd4a-d3ba8775c299",
+      "c6ede203-cd4c-4f2a-96d0-f2efec25dc66",
+      "c6fcee7e-0169-4608-8daa-95e01750ca20",
+      "d32821ef-4750-4359-a3da-be5e523d7611",
+      "d9987e30-b3cc-4a53-9824-fe7640684d3c",
+      "da84b007-4bb8-4d32-ba45-209aa267ede3",
+      "e35da581-b22b-4f36-bd7f-e74cbee19ed4",
+      "e3a0c31c-c173-45cc-ae9c-1e057d62c950",
+      "fa017930-1883-447e-9da7-7006884dea3a",
+      "fe9f2e45-0764-4a85-bf82-dd1e1fbfe293",
+      "ff6c0c42-3c1d-40af-a6cf-a632a6f2cf6e"
+    ],
+    "test": [
+      "01022f75-4028-46b9-8fd9-a53c5bc1a3af",
+      "023b5afb-b8a0-4f13-8eb5-60e1debf414a",
+      "02658c6d-607c-4fd6-a189-84f191e32f1a",
+      "0ab32e50-6122-4994-967a-cd2ced3a344b",
+      "122edb27-13e8-4feb-8bab-01a6abb62c3e",
+      "1780ce37-25fa-48fe-a24c-4e38b29ba9e9",
+      "17cece36-6c2d-4ef6-8cd5-005628a5aac1",
+      "18710d65-0569-4905-a937-fa5c0166ac90",
+      "19f206f3-d20b-49c5-8d2d-a90556c9eca0",
+      "230abe2b-2cae-40b2-bb19-43441e4a2d42",
+      "2c09c82a-f744-45c4-aba2-e1a57e2686b6",
+      "2f20df3a-4945-4be9-ad27-c95de2972a56",
+      "2f2b2f40-f5e3-4f80-97d3-40d97f135298",
+      "321023b8-158b-4db9-bc1d-0ce317e0cfba",
+      "3817f1f5-4b57-4a24-8dac-08b73636010d",
+      "3a2c487a-bc2a-4d95-8e73-3e34720dcdc7",
+      "3e21eaa9-5a8f-4dd0-9d58-b306ddf6d523",
+      "41316e3a-1dee-46f4-9c7a-07c9d0aaea65",
+      "436f055f-6a62-4364-b829-bdc88823601e",
+      "4626b002-fc0f-41ce-8d53-55193e201f6a",
+      "49bf794e-5127-43a8-b987-8287e19a4d4a",
+      "4bf0ccb6-ebaa-4021-9a9b-bf9fc214646a",
+      "5149675b-660f-4af1-8427-54e3c792ba32",
+      "53bbda16-0d49-4506-b01d-0eb09cece2d7",
+      "53bd1a3f-638a-4fba-81f2-06eb1483a529",
+      "6a3bee3e-e7c7-4ac3-8d66-7e9a28280fc1",
+      "6a57ea83-ac11-47d9-b189-6d89cea02d4a",
+      "75a439f2-7b17-4463-aacc-fa56c32f34f8",
+      "7837b91b-3efc-410c-a5ae-c62c565fde55",
+      "7afab071-e8ba-4f02-b45c-ef25094ed86f",
+      "8acfaeb3-25e0-4d69-91c9-85f12e79901d",
+      "8d1e68bc-0eb2-4c03-8d6c-97e76d137f4d",
+      "a0c6efa6-2522-403e-91d6-05d78a48e001",
+      "a8931b43-9f7d-4c65-8a36-9c4c6e3cdbe9",
+      "a9ed6f09-2a83-4f1c-b2f7-7ea382d19f6c",
+      "af343fe7-e01c-420f-804a-46d8cb3e27a0",
+      "b286fd48-483e-49ff-98dd-1f4f8bdea485",
+      "c2c43737-42a2-44aa-a32c-74621b2bfbfc",
+      "c964c6d7-6b35-4f77-a895-f557ee741cd7",
+      "cf8f5640-0de3-4018-9f2d-893db202b168",
+      "d05cfefc-4a33-47b6-a762-c1b9ce86b2c6",
+      "d095bba4-abdc-4d5c-aee8-cf10b5db9fe5",
+      "d1bd4e3a-8006-4300-9985-8ce93370d7da",
+      "d42b0f4b-e940-41d0-8187-330d4628cae7",
+      "e0dfc5f4-ae8e-44c9-8474-4e3dea423a22",
+      "e15454d6-7bf8-4a37-9b40-89adca25bdbe",
+      "e2451d9c-37bf-4d54-b959-f04ff425a738",
+      "e3b8ab30-24be-4661-8806-4421b0c82a09",
+      "e757333d-96b2-4d63-9311-f347ddb76566",
+      "ec3de0ea-b871-4aa0-b0c0-844803834d88",
+      "ec8cf2d7-4900-462c-b2bc-a3931efa3ede",
+      "ee5967c3-f116-465f-b061-3f5859b526ed",
+      "ee7d6bf0-44fe-46e2-823b-93d59fd7fb64",
+      "f4817365-1046-4759-90ac-641ccd4e3fc3",
+      "f5bcfd20-4048-48a5-a228-bf0a7ba1fa63",
+      "f60c9963-c921-4c73-b1b8-efafae7c2ee0",
+      "f99bcebc-bd41-411e-9095-60f9a363e90c",
+      "fa329e4a-2d82-420f-90a6-c2a57fdc91a6",
+      "fd8a86f2-ba20-4d5d-b68e-24e5679fe76a",
+      "fe2849af-92ba-4717-82ff-329c6cc907e1"
+    ]
+  },
+  "server_version": "bkt-sim-v3-v2",
+  "server_flags": {
+    "BUD-1": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "BUD-2": {
+      "reliable": true,
+      "errors_raise_mastery": true
+    },
+    "BUD-3": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "BUD-4": {
+      "reliable": false,
+      "errors_raise_mastery": true
+    },
+    "PAY-1": {
+      "reliable": true,
+      "errors_raise_mastery": false
+    },
+    "PAY-2": {
+      "reliable": true,
+      "errors_raise_mastery": false
+    },
+    "PAY-3": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "SAV-1": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "SAV-2": {
+      "reliable": true,
+      "errors_raise_mastery": false
+    },
+    "SAV-3": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "SEC-1": {
+      "reliable": true,
+      "errors_raise_mastery": false
+    }
+  },
+  "flags_192": {
+    "BUD-1": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "BUD-2": {
+      "reliable": true,
+      "errors_raise_mastery": true
+    },
+    "BUD-3": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "BUD-4": {
+      "reliable": false,
+      "errors_raise_mastery": true
+    },
+    "PAY-1": {
+      "reliable": true,
+      "errors_raise_mastery": false
+    },
+    "PAY-2": {
+      "reliable": true,
+      "errors_raise_mastery": false
+    },
+    "PAY-3": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "SAV-1": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "SAV-2": {
+      "reliable": true,
+      "errors_raise_mastery": false
+    },
+    "SAV-3": {
+      "reliable": false,
+      "errors_raise_mastery": false
+    },
+    "SEC-1": {
+      "reliable": true,
+      "errors_raise_mastery": false
+    }
+  },
+  "flag_differences": [],
+  "parents": [
+    "BUD-1",
+    "BUD-2",
+    "BUD-3",
+    "PAY-1",
+    "PAY-3",
+    "SAV-1",
+    "SAV-2"
+  ],
+  "training": {
+    "H": 0.7908,
+    "days": 118272,
+    "high_share": 0.20014880952380953,
+    "H_pre": 0.6853,
+    "parent_days": 75264,
+    "ready_share": 0.40013818027210885
+  },
+  "validation": {
+    "overall": {
+      "T_conf": null,
+      "T_pre": null,
+      "confidence_grid": [
+        {
+          "threshold": 0.5,
+          "days": 29568,
+          "marked": 11559,
+          "marked_children": 48,
+          "high": 4811,
+          "true_positive": 4216,
+          "precision": {
+            "value": 0.364737434034086,
+            "ci95": [
+              0.2690382364704481,
+              0.4514783099076651
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.8763250883392226,
+            "ci95": [
+              0.8230322996550129,
+              0.923271502150215
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.39092938311688313,
+            "ci95": [
+              0.3461131966991342,
+              0.43579545454545443
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 1319,
+            "marked_children": 44,
+            "precision": {
+              "value": 0.11372251705837756,
+              "ci95": [
+                0.03216931341383341,
+                0.20825460481734737
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 10240,
+            "marked_children": 48,
+            "precision": {
+              "value": 0.3970703125,
+              "ci95": [
+                0.3000389540106586,
+                0.4847791254646295
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.55,
+          "days": 29568,
+          "marked": 11022,
+          "marked_children": 48,
+          "high": 4811,
+          "true_positive": 4158,
+          "precision": {
+            "value": 0.3772455089820359,
+            "ci95": [
+              0.28308861070923896,
+              0.46538805843087583
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.8642693826647266,
+            "ci95": [
+              0.8095409878773019,
+              0.9109142743894085
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.37276785714285715,
+            "ci95": [
+              0.3263274485930736,
+              0.4198863636363636
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 1319,
+            "marked_children": 44,
+            "precision": {
+              "value": 0.11372251705837756,
+              "ci95": [
+                0.03216931341383341,
+                0.20825460481734737
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 9703,
+            "marked_children": 48,
+            "precision": {
+              "value": 0.4130681232608472,
+              "ci95": [
+                0.3153502437948062,
+                0.5008928216530644
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.6,
+          "days": 29568,
+          "marked": 10672,
+          "marked_children": 48,
+          "high": 4811,
+          "true_positive": 4111,
+          "precision": {
+            "value": 0.3852136431784108,
+            "ci95": [
+              0.28980039982956907,
+              0.4733988066587805
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.8545001039284972,
+            "ci95": [
+              0.8012225697129197,
+              0.8999688392786649
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.36093073593073594,
+            "ci95": [
+              0.314350818452381,
+              0.407809963474026
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 1251,
+            "marked_children": 44,
+            "precision": {
+              "value": 0.11990407673860912,
+              "ci95": [
+                0.03451104559134147,
+                0.218609586457642
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 9421,
+            "marked_children": 48,
+            "precision": {
+              "value": 0.420443689629551,
+              "ci95": [
+                0.3226314168734325,
+                0.5076303212473032
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.65,
+          "days": 29568,
+          "marked": 9981,
+          "marked_children": 48,
+          "high": 4811,
+          "true_positive": 4049,
+          "precision": {
+            "value": 0.40567077447149585,
+            "ci95": [
+              0.30703125595087544,
+              0.4949329653093715
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.8416129702764498,
+            "ci95": [
+              0.7873842445329212,
+              0.8889152229882366
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.33756087662337664,
+            "ci95": [
+              0.2917664366883117,
+              0.38426931141774895
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 943,
+            "marked_children": 43,
+            "precision": {
+              "value": 0.15270413573700956,
+              "ci95": [
+                0.04244672843080486,
+                0.27646360954720256
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 9038,
+            "marked_children": 48,
+            "precision": {
+              "value": 0.43206461606550123,
+              "ci95": [
+                0.33093164648755397,
+                0.5206195037667319
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.7,
+          "days": 29568,
+          "marked": 9450,
+          "marked_children": 48,
+          "high": 4811,
+          "true_positive": 3945,
+          "precision": {
+            "value": 0.4174603174603175,
+            "ci95": [
+              0.3151697355923895,
+              0.5065741804355519
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.8199958428601123,
+            "ci95": [
+              0.7616113472799216,
+              0.8715008854925889
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.3196022727272727,
+            "ci95": [
+              0.2737680938852814,
+              0.36617796266233765
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 905,
+            "marked_children": 43,
+            "precision": {
+              "value": 0.1591160220994475,
+              "ci95": [
+                0.04446644551111371,
+                0.28698667618367807
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 8545,
+            "marked_children": 47,
+            "precision": {
+              "value": 0.44482153306026917,
+              "ci95": [
+                0.3418175955493464,
+                0.534338278916957
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.75,
+          "days": 29568,
+          "marked": 8894,
+          "marked_children": 47,
+          "high": 4811,
+          "true_positive": 3866,
+          "precision": {
+            "value": 0.4346750618394423,
+            "ci95": [
+              0.3311665963434436,
+              0.5266533158566732
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.8035751403034712,
+            "ci95": [
+              0.7425494024634487,
+              0.8588629120430277
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.3007981601731602,
+            "ci95": [
+              0.25583992830086577,
+              0.3467955221861472
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 809,
+            "marked_children": 43,
+            "precision": {
+              "value": 0.1681087762669963,
+              "ci95": [
+                0.049219668277393235,
+                0.29825016086365896
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 8085,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.4613481756338899,
+              "ci95": [
+                0.3565861137232104,
+                0.5510088388987087
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.8,
+          "days": 29568,
+          "marked": 8357,
+          "marked_children": 47,
+          "high": 4811,
+          "true_positive": 3738,
+          "precision": {
+            "value": 0.44728969725978224,
+            "ci95": [
+              0.3390511974533363,
+              0.542436757507976
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.776969445021825,
+            "ci95": [
+              0.7064573046128533,
+              0.8388743682810064
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.2826366341991342,
+            "ci95": [
+              0.23921046401515153,
+              0.3278239989177489
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 809,
+            "marked_children": 43,
+            "precision": {
+              "value": 0.1681087762669963,
+              "ci95": [
+                0.049219668277393235,
+                0.29825016086365896
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 7548,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.47721250662427134,
+              "ci95": [
+                0.3678053375391573,
+                0.5714334480068094
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.85,
+          "days": 29568,
+          "marked": 7667,
+          "marked_children": 47,
+          "high": 4811,
+          "true_positive": 3582,
+          "precision": {
+            "value": 0.4671970783878962,
+            "ci95": [
+              0.3550541275791026,
+              0.560948244267197
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.7445437538973186,
+            "ci95": [
+              0.6696675754449891,
+              0.8137685681665274
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.25930059523809523,
+            "ci95": [
+              0.21881510416666666,
+              0.3006696428571428
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 601,
+            "marked_children": 43,
+            "precision": {
+              "value": 0.1464226289517471,
+              "ci95": [
+                0.04520895604940092,
+                0.2669876179655436
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 7066,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.4944806113784319,
+              "ci95": [
+                0.38234069895731354,
+                0.587825665122405
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.9,
+          "days": 29568,
+          "marked": 6752,
+          "marked_children": 47,
+          "high": 4811,
+          "true_positive": 3344,
+          "precision": {
+            "value": 0.495260663507109,
+            "ci95": [
+              0.37699356198862755,
+              0.5907609097902092
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.6950737892330077,
+            "ci95": [
+              0.6120517887667662,
+              0.7682983288166215
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.22835497835497837,
+            "ci95": [
+              0.18993337391774892,
+              0.2674208603896104
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 499,
+            "marked_children": 42,
+            "precision": {
+              "value": 0.17635270541082165,
+              "ci95": [
+                0.055336575646501,
+                0.3257221135029354
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 6253,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.5207100591715976,
+              "ci95": [
+                0.4035699058663735,
+                0.6162770455161495
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.95,
+          "days": 29568,
+          "marked": 5860,
+          "marked_children": 47,
+          "high": 4811,
+          "true_positive": 3018,
+          "precision": {
+            "value": 0.5150170648464164,
+            "ci95": [
+              0.3877562761390969,
+              0.6180984361022731
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.6273124090625649,
+            "ci95": [
+              0.5408066217072004,
+              0.7082030572384949
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.19818722943722944,
+            "ci95": [
+              0.16250422754329005,
+              0.2353913014069264
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 2833,
+            "marked": 465,
+            "marked_children": 39,
+            "precision": {
+              "value": 0.17849462365591398,
+              "ci95": [
+                0.05366569230107896,
+                0.3351685214626389
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 14017,
+            "marked": 5395,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.5440222428174235,
+              "ci95": [
+                0.41991227626891897,
+                0.6450773419167329
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        }
+      ],
+      "prerequisite_grid": [
+        {
+          "threshold": 0.5,
+          "days": 18816,
+          "marked": 8602,
+          "marked_children": 48,
+          "high": 6210,
+          "true_positive": 4940,
+          "precision": {
+            "value": 0.5742850499883748,
+            "ci95": [
+              0.4681935222799164,
+              0.6649196142189471
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.7954911433172303,
+            "ci95": [
+              0.7395195177839274,
+              0.8468737318637642
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.45716411564625853,
+            "ci95": [
+              0.4065529336734694,
+              0.5073368409863945
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 681,
+            "marked_children": 34,
+            "precision": {
+              "value": 0.20851688693098386,
+              "ci95": [
+                0.06939973668444294,
+                0.369759801153663
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 7921,
+            "marked_children": 48,
+            "precision": {
+              "value": 0.6057315995455119,
+              "ci95": [
+                0.49674237346117556,
+                0.6950256756433936
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.55,
+          "days": 18816,
+          "marked": 8162,
+          "marked_children": 48,
+          "high": 6210,
+          "true_positive": 4833,
+          "precision": {
+            "value": 0.5921342808135261,
+            "ci95": [
+              0.48671589999274034,
+              0.6823619712723636
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.7782608695652173,
+            "ci95": [
+              0.7206311142499783,
+              0.8304214723434882
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.4337797619047619,
+            "ci95": [
+              0.37967155612244896,
+              0.48624176232993194
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 681,
+            "marked_children": 34,
+            "precision": {
+              "value": 0.20851688693098386,
+              "ci95": [
+                0.06939973668444294,
+                0.369759801153663
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 7481,
+            "marked_children": 48,
+            "precision": {
+              "value": 0.6270552065231921,
+              "ci95": [
+                0.5197747462680018,
+                0.713438723778318
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.6,
+          "days": 18816,
+          "marked": 7837,
+          "marked_children": 48,
+          "high": 6210,
+          "true_positive": 4701,
+          "precision": {
+            "value": 0.5998468801837438,
+            "ci95": [
+              0.493386106961048,
+              0.690302989907987
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.7570048309178744,
+            "ci95": [
+              0.6950152592967117,
+              0.8106726920963302
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.41650722789115646,
+            "ci95": [
+              0.3627125850340136,
+              0.4691764987244898
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 613,
+            "marked_children": 32,
+            "precision": {
+              "value": 0.22185970636215335,
+              "ci95": [
+                0.06968196662599627,
+                0.3992845390394187
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 7224,
+            "marked_children": 48,
+            "precision": {
+              "value": 0.631921373200443,
+              "ci95": [
+                0.525260157559492,
+                0.717600755694593
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.65,
+          "days": 18816,
+          "marked": 7206,
+          "marked_children": 48,
+          "high": 6210,
+          "true_positive": 4526,
+          "precision": {
+            "value": 0.6280877046905357,
+            "ci95": [
+              0.5199259126176083,
+              0.7196619523750188
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.7288244766505636,
+            "ci95": [
+              0.6663261979450581,
+              0.7830351715147088
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.3829719387755102,
+            "ci95": [
+              0.3300860969387755,
+              0.43575547406462584
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 339,
+            "marked_children": 24,
+            "precision": {
+              "value": 0.25663716814159293,
+              "ci95": [
+                0.04468877931830005,
+                0.5110668328309758
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 6867,
+            "marked_children": 48,
+            "precision": {
+              "value": 0.6464249308286005,
+              "ci95": [
+                0.5376388651221495,
+                0.7336720160422451
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.7,
+          "days": 18816,
+          "marked": 6748,
+          "marked_children": 47,
+          "high": 6210,
+          "true_positive": 4420,
+          "precision": {
+            "value": 0.6550088915234143,
+            "ci95": [
+              0.5493689167917832,
+              0.7429670365518944
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.711755233494364,
+            "ci95": [
+              0.645178447255476,
+              0.7705071572991032
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.3586309523809524,
+            "ci95": [
+              0.3048296662414966,
+              0.41188748937074826
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 301,
+            "marked_children": 20,
+            "precision": {
+              "value": 0.2823920265780731,
+              "ci95": [
+                0.04845669382861058,
+                0.5637899900683178
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 6447,
+            "marked_children": 47,
+            "precision": {
+              "value": 0.6724057701256398,
+              "ci95": [
+                0.5651587503579042,
+                0.7583031300689763
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.75,
+          "days": 18816,
+          "marked": 6286,
+          "marked_children": 46,
+          "high": 6210,
+          "true_positive": 4233,
+          "precision": {
+            "value": 0.6734012090359529,
+            "ci95": [
+              0.566626324041363,
+              0.7628675994659532
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.6816425120772946,
+            "ci95": [
+              0.61010855833375,
+              0.7447703751717958
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.33407738095238093,
+            "ci95": [
+              0.2806653911564626,
+              0.38749202806122446
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 205,
+            "marked_children": 13,
+            "precision": {
+              "value": 0.23902439024390243,
+              "ci95": [
+                0.0,
+                0.5914768292682926
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 6081,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.6880447294852821,
+              "ci95": [
+                0.5775298707680305,
+                0.7760437934287787
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.8,
+          "days": 18816,
+          "marked": 5813,
+          "marked_children": 46,
+          "high": 6210,
+          "true_positive": 3984,
+          "precision": {
+            "value": 0.6853603991054533,
+            "ci95": [
+              0.574290184432212,
+              0.7763763545016026
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.6415458937198067,
+            "ci95": [
+              0.5653692815778564,
+              0.7110539322557721
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.3089392006802721,
+            "ci95": [
+              0.25775536777210883,
+              0.3598732461734693
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 205,
+            "marked_children": 13,
+            "precision": {
+              "value": 0.23902439024390243,
+              "ci95": [
+                0.0,
+                0.5914768292682926
+              ],
+              "valid_repeats": 2000
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 5608,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.7016761768901569,
+              "ci95": [
+                0.5917032057421354,
+                0.791462992349061
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.85,
+          "days": 18816,
+          "marked": 5253,
+          "marked_children": 46,
+          "high": 6210,
+          "true_positive": 3727,
+          "precision": {
+            "value": 0.7094993337140681,
+            "ci95": [
+              0.594634353421353,
+              0.8019071384789483
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.6001610305958132,
+            "ci95": [
+              0.5282399403316574,
+              0.6679872911297091
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.2791772959183674,
+            "ci95": [
+              0.23260390093537417,
+              0.3265864158163265
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 52,
+            "marked_children": 8,
+            "precision": {
+              "value": 0.019230769230769232,
+              "ci95": [
+                0.0,
+                0.09768292682926819
+              ],
+              "valid_repeats": 1999
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 5201,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.7164006921745818,
+              "ci95": [
+                0.6017504791103764,
+                0.8076695278393609
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.9,
+          "days": 18816,
+          "marked": 4464,
+          "marked_children": 46,
+          "high": 6210,
+          "true_positive": 3326,
+          "precision": {
+            "value": 0.7450716845878136,
+            "ci95": [
+              0.630083255878041,
+              0.83453841136253
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.5355877616747182,
+            "ci95": [
+              0.4613704933586338,
+              0.605100124557778
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.2372448979591837,
+            "ci95": [
+              0.19339657738095237,
+              0.2818943983843537
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 0,
+            "marked_children": 0,
+            "precision": {
+              "value": null,
+              "ci95": null,
+              "valid_repeats": 0
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 4464,
+            "marked_children": 46,
+            "precision": {
+              "value": 0.7450716845878136,
+              "ci95": [
+                0.630083255878041,
+                0.83453841136253
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        },
+        {
+          "threshold": 0.95,
+          "days": 18816,
+          "marked": 3714,
+          "marked_children": 45,
+          "high": 6210,
+          "true_positive": 2888,
+          "precision": {
+            "value": 0.7775982767905224,
+            "ci95": [
+              0.6617355445591474,
+              0.8687190341871731
+            ],
+            "valid_repeats": 2000
+          },
+          "recall": {
+            "value": 0.4650563607085346,
+            "ci95": [
+              0.38920143678398267,
+              0.5407796790004937
+            ],
+            "valid_repeats": 2000
+          },
+          "share": {
+            "value": 0.19738520408163265,
+            "ci95": [
+              0.1560374149659864,
+              0.23889774659863944
+            ],
+            "valid_repeats": 2000
+          },
+          "exact_min": {
+            "days": 1854,
+            "marked": 0,
+            "marked_children": 0,
+            "precision": {
+              "value": null,
+              "ci95": null,
+              "valid_repeats": 0
+            }
+          },
+          "above_min": {
+            "days": 10295,
+            "marked": 3714,
+            "marked_children": 45,
+            "precision": {
+              "value": 0.7775982767905224,
+              "ci95": [
+                0.6617355445591474,
+                0.8687190341871731
+              ],
+              "valid_repeats": 2000
+            }
+          }
+        }
+      ]
+    },
+    "confident_by_skill": {
+      "overall": {
+        "days": 29568,
+        "share": null
+      },
+      "BUD-1": {
+        "days": 2688,
+        "share": null
+      },
+      "BUD-2": {
+        "days": 2688,
+        "share": null
+      },
+      "BUD-3": {
+        "days": 2688,
+        "share": null
+      },
+      "BUD-4": {
+        "days": 2688,
+        "share": null
+      },
+      "PAY-1": {
+        "days": 2688,
+        "share": null
+      },
+      "PAY-2": {
+        "days": 2688,
+        "share": null
+      },
+      "PAY-3": {
+        "days": 2688,
+        "share": null
+      },
+      "SAV-1": {
+        "days": 2688,
+        "share": null
+      },
+      "SAV-2": {
+        "days": 2688,
+        "share": null
+      },
+      "SAV-3": {
+        "days": 2688,
+        "share": null
+      },
+      "SEC-1": {
+        "days": 2688,
+        "share": null
+      }
+    },
+    "by_reliability": {
+      "true": {
+        "T_conf": null,
+        "T_pre": null,
+        "confidence_grid": [
+          {
+            "threshold": 0.5,
+            "days": 13440,
+            "marked": 5041,
+            "marked_children": 47,
+            "high": 2067,
+            "true_positive": 1766,
+            "precision": {
+              "value": 0.3503273160087284,
+              "ci95": [
+                0.2511272136862781,
+                0.4391633717737506
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8543783260764393,
+              "ci95": [
+                0.7894354443782674,
+                0.9134199849921886
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.3750744047619048,
+              "ci95": [
+                0.3215680803571429,
+                0.4340029761904762
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 626,
+              "marked_children": 37,
+              "precision": {
+                "value": 0.0463258785942492,
+                "ci95": [
+                  0.0016662541254125413,
+                  0.1149082490819241
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 4415,
+              "marked_children": 47,
+              "precision": {
+                "value": 0.39343148357870894,
+                "ci95": [
+                  0.290171580100434,
+                  0.47933712569579756
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.55,
+            "days": 13440,
+            "marked": 4716,
+            "marked_children": 47,
+            "high": 2067,
+            "true_positive": 1731,
+            "precision": {
+              "value": 0.36704834605597964,
+              "ci95": [
+                0.2665485342811075,
+                0.4542993887550168
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8374455732946299,
+              "ci95": [
+                0.7742049596177731,
+                0.8975840702608794
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.3508928571428571,
+              "ci95": [
+                0.2946186755952381,
+                0.4095982142857143
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 626,
+              "marked_children": 37,
+              "precision": {
+                "value": 0.0463258785942492,
+                "ci95": [
+                  0.0016662541254125413,
+                  0.1149082490819241
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 4090,
+              "marked_children": 47,
+              "precision": {
+                "value": 0.4161369193154034,
+                "ci95": [
+                  0.3129158365327119,
+                  0.5017128231812303
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.6,
+            "days": 13440,
+            "marked": 4607,
+            "marked_children": 47,
+            "high": 2067,
+            "true_positive": 1708,
+            "precision": {
+              "value": 0.3707401779900152,
+              "ci95": [
+                0.2705022638766255,
+                0.4559966102431888
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.826318335752298,
+              "ci95": [
+                0.7623322468584324,
+                0.8885802450579577
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.34278273809523807,
+              "ci95": [
+                0.2866796875,
+                0.4014992559523809
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 621,
+              "marked_children": 37,
+              "precision": {
+                "value": 0.04669887278582931,
+                "ci95": [
+                  0.001677503378038839,
+                  0.11542750929368006
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 3986,
+              "marked_children": 47,
+              "precision": {
+                "value": 0.4212242849974912,
+                "ci95": [
+                  0.31906422170674686,
+                  0.5052138540589451
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.65,
+            "days": 13440,
+            "marked": 4148,
+            "marked_children": 46,
+            "high": 2067,
+            "true_positive": 1659,
+            "precision": {
+              "value": 0.3999517839922854,
+              "ci95": [
+                0.29429934329660173,
+                0.48739110864948104
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8026124818577649,
+              "ci95": [
+                0.73180200807562,
+                0.8705179719792693
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.3086309523809524,
+              "ci95": [
+                0.25311197916666667,
+                0.36688988095238095
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 337,
+              "marked_children": 31,
+              "precision": {
+                "value": 0.06824925816023739,
+                "ci95": [
+                  0.0,
+                  0.194918032786885
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 3811,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.4292836525846235,
+                "ci95": [
+                  0.32537636724084257,
+                  0.5151449832203906
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.7,
+            "days": 13440,
+            "marked": 3914,
+            "marked_children": 46,
+            "high": 2067,
+            "true_positive": 1571,
+            "precision": {
+              "value": 0.40137966274910575,
+              "ci95": [
+                0.2927466414130989,
+                0.4907168965359023
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7600387034349299,
+              "ci95": [
+                0.6852434385645619,
+                0.8361407297754112
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.2912202380952381,
+              "ci95": [
+                0.23712611607142856,
+                0.34799293154761907
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 301,
+              "marked_children": 30,
+              "precision": {
+                "value": 0.07641196013289037,
+                "ci95": [
+                  0.0,
+                  0.2137467408035686
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 3613,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.4284528092997509,
+                "ci95": [
+                  0.3199980821459883,
+                  0.5150801194267165
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.75,
+            "days": 13440,
+            "marked": 3668,
+            "marked_children": 45,
+            "high": 2067,
+            "true_positive": 1549,
+            "precision": {
+              "value": 0.4223009814612868,
+              "ci95": [
+                0.3113139603082148,
+                0.5129930053667048
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7493952588292211,
+              "ci95": [
+                0.6735934921262885,
+                0.824921297480804
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.27291666666666664,
+              "ci95": [
+                0.22008556547619046,
+                0.32947172619047616
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 301,
+              "marked_children": 30,
+              "precision": {
+                "value": 0.07641196013289037,
+                "ci95": [
+                  0.0,
+                  0.2137467408035686
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 3367,
+              "marked_children": 45,
+              "precision": {
+                "value": 0.45322245322245325,
+                "ci95": [
+                  0.3400895703995422,
+                  0.5406470461214069
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.8,
+            "days": 13440,
+            "marked": 3352,
+            "marked_children": 45,
+            "high": 2067,
+            "true_positive": 1473,
+            "precision": {
+              "value": 0.43943914081145585,
+              "ci95": [
+                0.3204824077166375,
+                0.5404592879856307
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7126269956458636,
+              "ci95": [
+                0.6155454545454545,
+                0.7980344718359857
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.2494047619047619,
+              "ci95": [
+                0.19903273809523808,
+                0.3014973958333333
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 301,
+              "marked_children": 30,
+              "precision": {
+                "value": 0.07641196013289037,
+                "ci95": [
+                  0.0,
+                  0.2137467408035686
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 3051,
+              "marked_children": 45,
+              "precision": {
+                "value": 0.4752540150770239,
+                "ci95": [
+                  0.3520416372390384,
+                  0.5734481452143035
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.85,
+            "days": 13440,
+            "marked": 3137,
+            "marked_children": 44,
+            "high": 2067,
+            "true_positive": 1442,
+            "precision": {
+              "value": 0.45967484858144725,
+              "ci95": [
+                0.3383931094497657,
+                0.560053367544371
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.6976294146105467,
+              "ci95": [
+                0.60369143174386,
+                0.7821627130947095
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.2334077380952381,
+              "ci95": [
+                0.1853422619047619,
+                0.28467261904761904
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 255,
+              "marked_children": 30,
+              "precision": {
+                "value": 0.09019607843137255,
+                "ci95": [
+                  0.0,
+                  0.23382925091785817
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 2882,
+              "marked_children": 44,
+              "precision": {
+                "value": 0.49236641221374045,
+                "ci95": [
+                  0.3682688889288905,
+                  0.590392575626653
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.9,
+            "days": 13440,
+            "marked": 2710,
+            "marked_children": 42,
+            "high": 2067,
+            "true_positive": 1373,
+            "precision": {
+              "value": 0.5066420664206642,
+              "ci95": [
+                0.37714521665504236,
+                0.6138605518589043
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.664247701983551,
+              "ci95": [
+                0.5572630651477721,
+                0.7547415376914524
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.20163690476190477,
+              "ci95": [
+                0.1566220238095238,
+                0.24933221726190474
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 157,
+              "marked_children": 22,
+              "precision": {
+                "value": 0.1464968152866242,
+                "ci95": [
+                  0.0,
+                  0.3743071851603529
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 2553,
+              "marked_children": 41,
+              "precision": {
+                "value": 0.5287896592244419,
+                "ci95": [
+                  0.39718966406365114,
+                  0.6320872926684811
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.95,
+            "days": 13440,
+            "marked": 2230,
+            "marked_children": 39,
+            "high": 2067,
+            "true_positive": 1202,
+            "precision": {
+              "value": 0.5390134529147982,
+              "ci95": [
+                0.3905524841163799,
+                0.6540827873190851
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.5815191098209966,
+              "ci95": [
+                0.4526105135488813,
+                0.6929329548617313
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.16592261904761904,
+              "ci95": [
+                0.12247023809523809,
+                0.21235863095238092
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1224,
+              "marked": 127,
+              "marked_children": 18,
+              "precision": {
+                "value": 0.14173228346456693,
+                "ci95": [
+                  0.0,
+                  0.416
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6053,
+              "marked": 2103,
+              "marked_children": 37,
+              "precision": {
+                "value": 0.5630052306229196,
+                "ci95": [
+                  0.420167848046887,
+                  0.6746024161859951
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          }
+        ],
+        "prerequisite_grid": [
+          {
+            "threshold": 0.5,
+            "days": 8064,
+            "marked": 3639,
+            "marked_children": 47,
+            "high": 2485,
+            "true_positive": 1908,
+            "precision": {
+              "value": 0.5243198680956307,
+              "ci95": [
+                0.4063266944230876,
+                0.6262523416459904
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7678068410462776,
+              "ci95": [
+                0.6836716269029848,
+                0.8422237574723095
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.45126488095238093,
+              "ci95": [
+                0.39556981646825395,
+                0.5085565476190477
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 389,
+              "marked_children": 28,
+              "precision": {
+                "value": 0.12853470437017994,
+                "ci95": [
+                  0.03152213886437188,
+                  0.28412292892958346
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 3250,
+              "marked_children": 47,
+              "precision": {
+                "value": 0.5716923076923077,
+                "ci95": [
+                  0.4513149521072854,
+                  0.6752917888338263
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.55,
+            "days": 8064,
+            "marked": 3401,
+            "marked_children": 47,
+            "high": 2485,
+            "true_positive": 1857,
+            "precision": {
+              "value": 0.5460158776830344,
+              "ci95": [
+                0.4270972694422276,
+                0.6473428054454777
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7472837022132797,
+              "ci95": [
+                0.6556302325581396,
+                0.8270199641806735
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.42175099206349204,
+              "ci95": [
+                0.36061197916666665,
+                0.4806640625
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 389,
+              "marked_children": 28,
+              "precision": {
+                "value": 0.12853470437017994,
+                "ci95": [
+                  0.03152213886437188,
+                  0.28412292892958346
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 3012,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.599933598937583,
+                "ci95": [
+                  0.4789630265129475,
+                  0.7008723463290827
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.6,
+            "days": 8064,
+            "marked": 3315,
+            "marked_children": 47,
+            "high": 2485,
+            "true_positive": 1812,
+            "precision": {
+              "value": 0.5466063348416289,
+              "ci95": [
+                0.42615432556993427,
+                0.6479056460248165
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7291750503018108,
+              "ci95": [
+                0.6371265727097195,
+                0.8065594405281714
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.41108630952380953,
+              "ci95": [
+                0.3514353918650793,
+                0.4706132192460317
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 384,
+              "marked_children": 28,
+              "precision": {
+                "value": 0.13020833333333334,
+                "ci95": [
+                  0.03180569098484177,
+                  0.28620822576018323
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 2931,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.6011600136472194,
+                "ci95": [
+                  0.4800810529961898,
+                  0.7034959351607791
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.65,
+            "days": 8064,
+            "marked": 2905,
+            "marked_children": 44,
+            "high": 2485,
+            "true_positive": 1685,
+            "precision": {
+              "value": 0.5800344234079173,
+              "ci95": [
+                0.4539173921879521,
+                0.6864990793176527
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.6780684104627767,
+              "ci95": [
+                0.5893413418900275,
+                0.7553830296913169
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.3602430555555556,
+              "ci95": [
+                0.30232514880952377,
+                0.41853298611111106
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 134,
+              "marked_children": 14,
+              "precision": {
+                "value": 0.007462686567164179,
+                "ci95": [
+                  0.0,
+                  0.037037037037037035
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 2771,
+              "marked_children": 44,
+              "precision": {
+                "value": 0.6077228437387224,
+                "ci95": [
+                  0.48242938136493013,
+                  0.7122440189942189
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.7,
+            "days": 8064,
+            "marked": 2719,
+            "marked_children": 44,
+            "high": 2485,
+            "true_positive": 1629,
+            "precision": {
+              "value": 0.5991173225450533,
+              "ci95": [
+                0.47163457920818685,
+                0.7048425572519084
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.6555331991951711,
+              "ci95": [
+                0.5668815319791708,
+                0.7373994136827304
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.33717757936507936,
+              "ci95": [
+                0.2795045882936508,
+                0.394602554563492
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 98,
+              "marked_children": 9,
+              "precision": {
+                "value": 0.01020408163265306,
+                "ci95": [
+                  0.0,
+                  0.05747679045092835
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 2621,
+              "marked_children": 44,
+              "precision": {
+                "value": 0.6211369706219,
+                "ci95": [
+                  0.49405617489485487,
+                  0.7269036795352584
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.75,
+            "days": 8064,
+            "marked": 2539,
+            "marked_children": 43,
+            "high": 2485,
+            "true_positive": 1561,
+            "precision": {
+              "value": 0.6148089799133517,
+              "ci95": [
+                0.48275374862435805,
+                0.723731889594076
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.6281690140845071,
+              "ci95": [
+                0.5362389230740887,
+                0.7169115723950341
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.3148561507936508,
+              "ci95": [
+                0.25731336805555555,
+                0.3710379464285714
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 98,
+              "marked_children": 9,
+              "precision": {
+                "value": 0.01020408163265306,
+                "ci95": [
+                  0.0,
+                  0.05747679045092835
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 2441,
+              "marked_children": 43,
+              "precision": {
+                "value": 0.6390823433019255,
+                "ci95": [
+                  0.5115221394240583,
+                  0.7497907725321888
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.8,
+            "days": 8064,
+            "marked": 2260,
+            "marked_children": 43,
+            "high": 2485,
+            "true_positive": 1406,
+            "precision": {
+              "value": 0.6221238938053097,
+              "ci95": [
+                0.48453147483573444,
+                0.7347722549963043
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.56579476861167,
+              "ci95": [
+                0.4702658701361531,
+                0.6577766418294184
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.2802579365079365,
+              "ci95": [
+                0.22668030753968255,
+                0.3322234623015873
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 98,
+              "marked_children": 9,
+              "precision": {
+                "value": 0.01020408163265306,
+                "ci95": [
+                  0.0,
+                  0.05747679045092835
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 2162,
+              "marked_children": 43,
+              "precision": {
+                "value": 0.6498612395929695,
+                "ci95": [
+                  0.513654135814764,
+                  0.7671406844611851
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.85,
+            "days": 8064,
+            "marked": 2120,
+            "marked_children": 42,
+            "high": 2485,
+            "true_positive": 1352,
+            "precision": {
+              "value": 0.6377358490566037,
+              "ci95": [
+                0.494836296654755,
+                0.7604022372401061
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.5440643863179074,
+              "ci95": [
+                0.4510028666985189,
+                0.6321085525467405
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.2628968253968254,
+              "ci95": [
+                0.21142733134920635,
+                0.31436631944444443
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 52,
+              "marked_children": 8,
+              "precision": {
+                "value": 0.019230769230769232,
+                "ci95": [
+                  0.0,
+                  0.09768292682926819
+                ],
+                "valid_repeats": 1999
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 2068,
+              "marked_children": 42,
+              "precision": {
+                "value": 0.6532882011605415,
+                "ci95": [
+                  0.5128713250819158,
+                  0.7743396358663974
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.9,
+            "days": 8064,
+            "marked": 1808,
+            "marked_children": 39,
+            "high": 2485,
+            "true_positive": 1224,
+            "precision": {
+              "value": 0.6769911504424779,
+              "ci95": [
+                0.5263014204778718,
+                0.8017152637281505
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.49255533199195173,
+              "ci95": [
+                0.40369782283264205,
+                0.5742390027411565
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.22420634920634921,
+              "ci95": [
+                0.17633928571428573,
+                0.2719618055555555
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 0,
+              "marked_children": 0,
+              "precision": {
+                "value": null,
+                "ci95": null,
+                "valid_repeats": 0
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 1808,
+              "marked_children": 39,
+              "precision": {
+                "value": 0.6769911504424779,
+                "ci95": [
+                  0.5263014204778718,
+                  0.8017152637281505
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.95,
+            "days": 8064,
+            "marked": 1442,
+            "marked_children": 34,
+            "high": 2485,
+            "true_positive": 1028,
+            "precision": {
+              "value": 0.7128987517337032,
+              "ci95": [
+                0.547144825164436,
+                0.848600588248944
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.413682092555332,
+              "ci95": [
+                0.3188904269941667,
+                0.5114746236077199
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.17881944444444445,
+              "ci95": [
+                0.1331845238095238,
+                0.22607886904761898
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 921,
+              "marked": 0,
+              "marked_children": 0,
+              "precision": {
+                "value": null,
+                "ci95": null,
+                "valid_repeats": 0
+              }
+            },
+            "above_min": {
+              "days": 4071,
+              "marked": 1442,
+              "marked_children": 34,
+              "precision": {
+                "value": 0.7128987517337032,
+                "ci95": [
+                  0.547144825164436,
+                  0.848600588248944
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          }
+        ]
+      },
+      "false": {
+        "T_conf": null,
+        "T_pre": null,
+        "confidence_grid": [
+          {
+            "threshold": 0.5,
+            "days": 16128,
+            "marked": 6518,
+            "marked_children": 48,
+            "high": 2744,
+            "true_positive": 2450,
+            "precision": {
+              "value": 0.37588217244553546,
+              "ci95": [
+                0.2768959267749759,
+                0.46976463167063276
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8928571428571429,
+              "ci95": [
+                0.8150971258963207,
+                0.952673943996203
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.40414186507936506,
+              "ci95": [
+                0.36054842509920637,
+                0.4469261532738095
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 693,
+              "marked_children": 42,
+              "precision": {
+                "value": 0.1746031746031746,
+                "ci95": [
+                  0.032453643002274976,
+                  0.3303945894477427
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 5825,
+              "marked_children": 48,
+              "precision": {
+                "value": 0.3998283261802575,
+                "ci95": [
+                  0.29927760905699335,
+                  0.4919213566623513
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.55,
+            "days": 16128,
+            "marked": 6306,
+            "marked_children": 48,
+            "high": 2744,
+            "true_positive": 2427,
+            "precision": {
+              "value": 0.38487155090390107,
+              "ci95": [
+                0.28428093975612784,
+                0.4805479092362655
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8844752186588921,
+              "ci95": [
+                0.8067853857310135,
+                0.9433794262083226
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.39099702380952384,
+              "ci95": [
+                0.34597594246031743,
+                0.4347718253968254
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 693,
+              "marked_children": 42,
+              "precision": {
+                "value": 0.1746031746031746,
+                "ci95": [
+                  0.032453643002274976,
+                  0.3303945894477427
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 5613,
+              "marked_children": 48,
+              "precision": {
+                "value": 0.41083199714947444,
+                "ci95": [
+                  0.30862857468677446,
+                  0.5062077375796425
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.6,
+            "days": 16128,
+            "marked": 6065,
+            "marked_children": 48,
+            "high": 2744,
+            "true_positive": 2403,
+            "precision": {
+              "value": 0.3962077493816983,
+              "ci95": [
+                0.2936102921403244,
+                0.49321765603226214
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.875728862973761,
+              "ci95": [
+                0.8002999694999238,
+                0.9339825597196937
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.37605406746031744,
+              "ci95": [
+                0.3300455729166667,
+                0.41989242311507935
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 630,
+              "marked_children": 42,
+              "precision": {
+                "value": 0.19206349206349208,
+                "ci95": [
+                  0.03601396132116471,
+                  0.3597505328807136
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 5435,
+              "marked_children": 48,
+              "precision": {
+                "value": 0.41987120515179394,
+                "ci95": [
+                  0.31756504158220095,
+                  0.515154258571227
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.65,
+            "days": 16128,
+            "marked": 5833,
+            "marked_children": 48,
+            "high": 2744,
+            "true_positive": 2390,
+            "precision": {
+              "value": 0.4097376992971027,
+              "ci95": [
+                0.30483185104742955,
+                0.5096791222624046
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8709912536443148,
+              "ci95": [
+                0.7953122577549012,
+                0.9292193963365502
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.3616691468253968,
+              "ci95": [
+                0.3168340773809524,
+                0.40699559771825394
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 606,
+              "marked_children": 42,
+              "precision": {
+                "value": 0.19966996699669967,
+                "ci95": [
+                  0.037681134151633495,
+                  0.37138701322477813
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 5227,
+              "marked_children": 48,
+              "precision": {
+                "value": 0.43409221350679167,
+                "ci95": [
+                  0.32837124861416167,
+                  0.5313894979452484
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.7,
+            "days": 16128,
+            "marked": 5536,
+            "marked_children": 48,
+            "high": 2744,
+            "true_positive": 2374,
+            "precision": {
+              "value": 0.4288294797687861,
+              "ci95": [
+                0.3204571211314931,
+                0.5315087121243229
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8651603498542274,
+              "ci95": [
+                0.7897189066796054,
+                0.9245292996220111
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.34325396825396826,
+              "ci95": [
+                0.29625341021825397,
+                0.38950892857142855
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 604,
+              "marked_children": 42,
+              "precision": {
+                "value": 0.20033112582781457,
+                "ci95": [
+                  0.03777201472936355,
+                  0.3714224905193094
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 4932,
+              "marked_children": 47,
+              "precision": {
+                "value": 0.45681265206812655,
+                "ci95": [
+                  0.3461149641960458,
+                  0.5584812321501428
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.75,
+            "days": 16128,
+            "marked": 5226,
+            "marked_children": 47,
+            "high": 2744,
+            "true_positive": 2317,
+            "precision": {
+              "value": 0.4433601224646001,
+              "ci95": [
+                0.33259993568185753,
+                0.5455095074447358
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8443877551020408,
+              "ci95": [
+                0.7651442827866244,
+                0.9092306015295265
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.3240327380952381,
+              "ci95": [
+                0.2790163070436508,
+                0.36941964285714285
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 508,
+              "marked_children": 41,
+              "precision": {
+                "value": 0.22244094488188976,
+                "ci95": [
+                  0.04369125905452331,
+                  0.4059677553093355
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 4718,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.4671470962272149,
+                "ci95": [
+                  0.35436711817716193,
+                  0.5706952009265559
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.8,
+            "days": 16128,
+            "marked": 5005,
+            "marked_children": 47,
+            "high": 2744,
+            "true_positive": 2265,
+            "precision": {
+              "value": 0.45254745254745254,
+              "ci95": [
+                0.33939454320287243,
+                0.5573383342797401
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8254373177842566,
+              "ci95": [
+                0.7461444425214093,
+                0.8927612176111227
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.3103298611111111,
+              "ci95": [
+                0.266987537202381,
+                0.35540674603174605
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 508,
+              "marked_children": 41,
+              "precision": {
+                "value": 0.22244094488188976,
+                "ci95": [
+                  0.04369125905452331,
+                  0.4059677553093355
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 4497,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.47854124972203693,
+                "ci95": [
+                  0.3652263985590542,
+                  0.5806768827377008
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.85,
+            "days": 16128,
+            "marked": 4530,
+            "marked_children": 47,
+            "high": 2744,
+            "true_positive": 2140,
+            "precision": {
+              "value": 0.47240618101545256,
+              "ci95": [
+                0.35788612888003063,
+                0.5720315463419277
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7798833819241983,
+              "ci95": [
+                0.6909835899508547,
+                0.8616548042254049
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.28087797619047616,
+              "ci95": [
+                0.24075985863095237,
+                0.3216145833333333
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 346,
+              "marked_children": 41,
+              "precision": {
+                "value": 0.18786127167630057,
+                "ci95": [
+                  0.05038689978249958,
+                  0.3774162942248632
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 4184,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.49593690248565964,
+                "ci95": [
+                  0.38152893477381,
+                  0.5974304109078497
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.9,
+            "days": 16128,
+            "marked": 4042,
+            "marked_children": 47,
+            "high": 2744,
+            "true_positive": 1971,
+            "precision": {
+              "value": 0.487629886194953,
+              "ci95": [
+                0.36930733848983427,
+                0.5945310512409078
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7182944606413995,
+              "ci95": [
+                0.619747709222256,
+                0.8069611661459447
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.2506200396825397,
+              "ci95": [
+                0.21186755952380953,
+                0.289622085813492
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 342,
+              "marked_children": 40,
+              "precision": {
+                "value": 0.19005847953216373,
+                "ci95": [
+                  0.051093028452256814,
+                  0.3829020057793641
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 3700,
+              "marked_children": 45,
+              "precision": {
+                "value": 0.5151351351351351,
+                "ci95": [
+                  0.3976166039683206,
+                  0.6208339672600142
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.95,
+            "days": 16128,
+            "marked": 3630,
+            "marked_children": 47,
+            "high": 2744,
+            "true_positive": 1816,
+            "precision": {
+              "value": 0.5002754820936639,
+              "ci95": [
+                0.37758613283308573,
+                0.6098996781350854
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.6618075801749271,
+              "ci95": [
+                0.5681679937210191,
+                0.7521854631517912
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.22507440476190477,
+              "ci95": [
+                0.18985615079365079,
+                0.26073133680555555
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 1609,
+              "marked": 338,
+              "marked_children": 37,
+              "precision": {
+                "value": 0.19230769230769232,
+                "ci95": [
+                  0.052025545705843106,
+                  0.384760273972602
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 7964,
+              "marked": 3292,
+              "marked_children": 45,
+              "precision": {
+                "value": 0.5318955042527339,
+                "ci95": [
+                  0.409095045889375,
+                  0.6457541877894858
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          }
+        ],
+        "prerequisite_grid": [
+          {
+            "threshold": 0.5,
+            "days": 10752,
+            "marked": 4963,
+            "marked_children": 48,
+            "high": 3725,
+            "true_positive": 3032,
+            "precision": {
+              "value": 0.610920814023776,
+              "ci95": [
+                0.5023877722970101,
+                0.7069558140791503
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.8139597315436241,
+              "ci95": [
+                0.7488827207224699,
+                0.8715778111616206
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.4615885416666667,
+              "ci95": [
+                0.40829613095238093,
+                0.515536644345238
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 292,
+              "marked_children": 26,
+              "precision": {
+                "value": 0.3150684931506849,
+                "ci95": [
+                  0.06955768868812347,
+                  0.561809412762349
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 4671,
+              "marked_children": 48,
+              "precision": {
+                "value": 0.6294155427103404,
+                "ci95": [
+                  0.5223991492145914,
+                  0.7232798183229451
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.55,
+            "days": 10752,
+            "marked": 4761,
+            "marked_children": 48,
+            "high": 3725,
+            "true_positive": 2976,
+            "precision": {
+              "value": 0.6250787649653434,
+              "ci95": [
+                0.5162099245450996,
+                0.7222122558313572
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7989261744966443,
+              "ci95": [
+                0.7324492527991879,
+                0.8573477130753454
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.4428013392857143,
+              "ci95": [
+                0.38597005208333335,
+                0.4978655133928571
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 292,
+              "marked_children": 26,
+              "precision": {
+                "value": 0.3150684931506849,
+                "ci95": [
+                  0.06955768868812347,
+                  0.561809412762349
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 4469,
+              "marked_children": 48,
+              "precision": {
+                "value": 0.6453345267397628,
+                "ci95": [
+                  0.534861796257145,
+                  0.7408235254405112
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.6,
+            "days": 10752,
+            "marked": 4522,
+            "marked_children": 48,
+            "high": 3725,
+            "true_positive": 2889,
+            "precision": {
+              "value": 0.6388766032728881,
+              "ci95": [
+                0.5270568042564633,
+                0.7376337704023475
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7755704697986577,
+              "ci95": [
+                0.7037918922506113,
+                0.8388515663783146
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.4205729166666667,
+              "ci95": [
+                0.36328125,
+                0.4768624441964284
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 229,
+              "marked_children": 21,
+              "precision": {
+                "value": 0.37554585152838427,
+                "ci95": [
+                  0.07078936918538688,
+                  0.6629258547136934
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 4293,
+              "marked_children": 48,
+              "precision": {
+                "value": 0.6529233636151875,
+                "ci95": [
+                  0.5420149829451872,
+                  0.7485481291455592
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.65,
+            "days": 10752,
+            "marked": 4301,
+            "marked_children": 48,
+            "high": 3725,
+            "true_positive": 2841,
+            "precision": {
+              "value": 0.6605440595210417,
+              "ci95": [
+                0.5482548832248025,
+                0.7565672643609846
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7626845637583892,
+              "ci95": [
+                0.6877913985987286,
+                0.8295606822637072
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.40001860119047616,
+              "ci95": [
+                0.3425409226190476,
+                0.4564732142857143
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 205,
+              "marked_children": 16,
+              "precision": {
+                "value": 0.4195121951219512,
+                "ci95": [
+                  0.08019854713093284,
+                  0.7322533917467495
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 4096,
+              "marked_children": 48,
+              "precision": {
+                "value": 0.672607421875,
+                "ci95": [
+                  0.5617378180055149,
+                  0.7656512311901505
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.7,
+            "days": 10752,
+            "marked": 4029,
+            "marked_children": 47,
+            "high": 3725,
+            "true_positive": 2791,
+            "precision": {
+              "value": 0.6927277240009928,
+              "ci95": [
+                0.5818477752543855,
+                0.7877201498412513
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7492617449664429,
+              "ci95": [
+                0.6733545328217032,
+                0.8175319521000547
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.37472098214285715,
+              "ci95": [
+                0.31547619047619047,
+                0.43266601562499996
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 203,
+              "marked_children": 16,
+              "precision": {
+                "value": 0.41379310344827586,
+                "ci95": [
+                  0.07198571428571428,
+                  0.7273915626856797
+                ],
+                "valid_repeats": 2000
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 3826,
+              "marked_children": 47,
+              "precision": {
+                "value": 0.707527443805541,
+                "ci95": [
+                  0.5997270321932532,
+                  0.798285853410863
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.75,
+            "days": 10752,
+            "marked": 3747,
+            "marked_children": 46,
+            "high": 3725,
+            "true_positive": 2672,
+            "precision": {
+              "value": 0.7131038163864425,
+              "ci95": [
+                0.599735706167626,
+                0.8068560146792539
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.7173154362416108,
+              "ci95": [
+                0.6415315753599057,
+                0.7849021561468373
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.34849330357142855,
+              "ci95": [
+                0.2909202938988095,
+                0.40615699404761907
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 107,
+              "marked_children": 6,
+              "precision": {
+                "value": 0.4485981308411215,
+                "ci95": [
+                  0.0,
+                  0.9056603773584906
+                ],
+                "valid_repeats": 1996
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 3640,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.7208791208791209,
+                "ci95": [
+                  0.60904258682706,
+                  0.8125035991685844
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.8,
+            "days": 10752,
+            "marked": 3553,
+            "marked_children": 46,
+            "high": 3725,
+            "true_positive": 2578,
+            "precision": {
+              "value": 0.7255840135097101,
+              "ci95": [
+                0.6136645867582666,
+                0.8195166014816939
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.6920805369127517,
+              "ci95": [
+                0.6134946751195222,
+                0.7661544948546982
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.33045014880952384,
+              "ci95": [
+                0.2732514880952381,
+                0.38839285714285715
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 107,
+              "marked_children": 6,
+              "precision": {
+                "value": 0.4485981308411215,
+                "ci95": [
+                  0.0,
+                  0.9056603773584906
+                ],
+                "valid_repeats": 1996
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 3446,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.7341845618107952,
+                "ci95": [
+                  0.6242479177216962,
+                  0.8245962677157812
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.85,
+            "days": 10752,
+            "marked": 3133,
+            "marked_children": 46,
+            "high": 3725,
+            "true_positive": 2375,
+            "precision": {
+              "value": 0.7580593680178742,
+              "ci95": [
+                0.6477453328132187,
+                0.8474318778951506
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.6375838926174496,
+              "ci95": [
+                0.5633261786408398,
+                0.7103560910715737
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.29138764880952384,
+              "ci95": [
+                0.2388346354166667,
+                0.3429222470238095
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 0,
+              "marked_children": 0,
+              "precision": {
+                "value": null,
+                "ci95": null,
+                "valid_repeats": 0
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 3133,
+              "marked_children": 46,
+              "precision": {
+                "value": 0.7580593680178742,
+                "ci95": [
+                  0.6477453328132187,
+                  0.8474318778951506
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.9,
+            "days": 10752,
+            "marked": 2656,
+            "marked_children": 45,
+            "high": 3725,
+            "true_positive": 2102,
+            "precision": {
+              "value": 0.7914156626506024,
+              "ci95": [
+                0.6846781189509997,
+                0.8773766030108725
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.5642953020134228,
+              "ci95": [
+                0.48557946373156086,
+                0.6415698639678253
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.24702380952380953,
+              "ci95": [
+                0.19791434151785714,
+                0.2963169642857143
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 0,
+              "marked_children": 0,
+              "precision": {
+                "value": null,
+                "ci95": null,
+                "valid_repeats": 0
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 2656,
+              "marked_children": 45,
+              "precision": {
+                "value": 0.7914156626506024,
+                "ci95": [
+                  0.6846781189509997,
+                  0.8773766030108725
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          },
+          {
+            "threshold": 0.95,
+            "days": 10752,
+            "marked": 2272,
+            "marked_children": 43,
+            "high": 3725,
+            "true_positive": 1860,
+            "precision": {
+              "value": 0.8186619718309859,
+              "ci95": [
+                0.7138443987321844,
+                0.9089254917670945
+              ],
+              "valid_repeats": 2000
+            },
+            "recall": {
+              "value": 0.4993288590604027,
+              "ci95": [
+                0.41997717457947914,
+                0.5835971044958856
+              ],
+              "valid_repeats": 2000
+            },
+            "share": {
+              "value": 0.2113095238095238,
+              "ci95": [
+                0.16655738467261905,
+                0.25669642857142855
+              ],
+              "valid_repeats": 2000
+            },
+            "exact_min": {
+              "days": 933,
+              "marked": 0,
+              "marked_children": 0,
+              "precision": {
+                "value": null,
+                "ci95": null,
+                "valid_repeats": 0
+              }
+            },
+            "above_min": {
+              "days": 6224,
+              "marked": 2272,
+              "marked_children": 43,
+              "precision": {
+                "value": 0.8186619718309859,
+                "ci95": [
+                  0.7138443987321844,
+                  0.9089254917670945
+                ],
+                "valid_repeats": 2000
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "test": null,
+  "status": "stopped_on_validation",
+  "stop_reason": "T_conf: ни одна точка сетки не удовлетворяет обоим критериям; T_pre < T_conf не определён.",
+  "seconds": 9.925844200013671
+}

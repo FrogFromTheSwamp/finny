@@ -1,0 +1,495 @@
+{
+  "budget-1": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 1, Урок 1",
+      "title": "Как распределять монеты?",
+      "art": "pet",
+      "button": "Начать"
+    },
+    {
+      "kind": "story",
+      "title": "На всё сразу денег не хватит, но…",
+      "body": "Грамотно составленный бюджет поможет решить, что можно купить, что того не стоит и сколько надо отложить, чтобы хватило на всё. Есть 3 простых правила!",
+      "art": "@/assets/library/learning/lesson/hand-coins.png",
+      "button": "И какие же?"
+    },
+    {
+      "kind": "story",
+      "title": "Первое правило",
+      "body": "Сначала — жизненно важное и необходимое. Еда, здоровье и уход. Этим жертвовать нельзя, поэтому эти расходы надо учитывать в первую очередь.",
+      "art": "@/assets/library/learning/lesson/needs-basket.png",
+      "button": "",
+      "arrow": true
+    },
+    {
+      "kind": "story",
+      "title": "Второе правило",
+      "body": "Потом учесть желания и потребности. Игрушки, сладости и развлечения. Их можно купить, если денег хватает.",
+      "art": "@/assets/library/learning/lesson/want-pet.png",
+      "button": "",
+      "arrow": true
+    },
+    {
+      "kind": "story",
+      "title": "Третье правило",
+      "body": "Не забыть отложить на цели и мечты! Всегда надо держать в уме, на что могут понадобиться деньги. Поэтому лучше регулярно откладывать часть средств.",
+      "art": "@/assets/library/learning/lesson/save-piggies.png",
+      "button": "",
+      "arrow": true
+    },
+    {
+      "kind": "groups",
+      "title": "У Финни есть 100 монет на неделю",
+      "body": "Помоги ему решить, что купить сейчас, а что оставить на потом.",
+      "groups": [
+        {
+          "label": "Жизненно важно",
+          "lines": [
+            "Еда",
+            "Витамины"
+          ]
+        },
+        {
+          "label": "Хочется",
+          "lines": [
+            "Мыльные пузыри",
+            "Сладости"
+          ]
+        },
+        {
+          "label": "Цели",
+          "lines": [
+            "Велосипед",
+            "Телефон"
+          ]
+        }
+      ],
+      "button": "Погнали!"
+    },
+    {
+      "kind": "shop",
+      "title": "Собери корзину",
+      "purseLabel": "Твой бюджет",
+      "purse": 100,
+      "items": [
+        {
+          "id": "food",
+          "label": "Еда",
+          "price": 45,
+          "image": "@/assets/library/food/meals/meal-1.png",
+          "role": "need"
+        },
+        {
+          "id": "vitamins",
+          "label": "Витамины",
+          "price": 15,
+          "image": "@/assets/library/food/vitamins/vitamin-c.png",
+          "role": "need"
+        },
+        {
+          "id": "bubbles",
+          "label": "Мыльные пузыри",
+          "price": 15,
+          "image": "@/assets/library/learning/items/soap-bubbles.png",
+          "role": "want"
+        },
+        {
+          "id": "sweets",
+          "label": "Сладости",
+          "price": 20,
+          "image": "@/assets/library/food/sweets/candy.png",
+          "role": "want"
+        }
+      ],
+      "task": "week"
+    }
+  ],
+  "budget-2": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 1, Урок 2",
+      "title": "Распредели бюджет на неделю",
+      "art": "@/assets/library/learning/lesson/hand-coins.png",
+      "week": true,
+      "button": "Начать"
+    },
+    {
+      "kind": "story",
+      "title": "До учёбы — 2 дня, у героя — 75 монет",
+      "body": "Расставь покупки от самой важной к той, которая может подождать, чтобы Финни знал, за чем идти в первую очередь.",
+      "art": "@/assets/library/learning/lesson/things-pile.png",
+      "button": "Дальше"
+    },
+    {
+      "kind": "priority"
+    }
+  ],
+  "budget-3": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 1, Урок 3",
+      "title": "Собираемся в поход!",
+      "body": "Не забудь отложить 30 монет на дорогу домой.",
+      "art": "@/assets/library/learning/lesson/backpack.png",
+      "button": "Начать"
+    },
+    {
+      "kind": "shop",
+      "title": "Что положить в корзину?",
+      "purseLabel": "Баланс",
+      "purse": 125,
+      "items": [
+        {
+          "id": "water",
+          "label": "Вода",
+          "price": 20,
+          "image": "@/assets/library/learning/lesson/bottle.png",
+          "role": "need"
+        },
+        {
+          "id": "sandwich",
+          "label": "Сэндвич",
+          "price": 25,
+          "image": "@/assets/library/learning/lesson/sandwich.png",
+          "role": "need"
+        },
+        {
+          "id": "raincoat",
+          "label": "Дождевик",
+          "price": 20,
+          "image": "@/assets/library/learning/lesson/raincoat.png",
+          "role": "need"
+        },
+        {
+          "id": "ticket",
+          "label": "Билет",
+          "price": 30,
+          "image": "@/assets/library/learning/lesson/ticket.png",
+          "role": "need"
+        },
+        {
+          "id": "stickers",
+          "label": "Наклейки",
+          "price": 15,
+          "image": "@/assets/library/learning/lesson/stickers.png",
+          "role": "want"
+        },
+        {
+          "id": "juice",
+          "label": "Лимонад",
+          "price": 15,
+          "image": "@/assets/library/learning/lesson/lemonade.png",
+          "role": "want"
+        }
+      ],
+      "task": "trip"
+    }
+  ],
+  "budget-4": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 1, Урок 4",
+      "title": "Финни приготовил карточки с утверждениями",
+      "body": "Реши, согласен ты с ними или нет.",
+      "art": "pet",
+      "marks": true,
+      "button": "Начать"
+    },
+    {
+      "kind": "swipe",
+      "cards": [
+        {
+          "id": "budget-4.swipe.1",
+          "text": "Бюджет — это план, который помогает распределить деньги на разные цели",
+          "answer": true,
+          "ok": "Правильно! Бюджет помогает решить, сколько денег оставить на важные расходы, желания и накопления.",
+          "bad": "Давай вспомним главное: бюджет помогает заранее решить, сколько денег потратить, сколько оставить и сколько отложить."
+        },
+        {
+          "id": "budget-4.swipe.2",
+          "text": "Если игрушка дорогая, откладывать на неё по одной монете бесполезно.",
+          "answer": false,
+          "ok": "Правильно! Накопление маленькими суммами помогает постепенно достичь большой цели.",
+          "bad": "Давай вспомним: если откладывать деньги понемногу, со временем можно накопить нужную сумму."
+        },
+        {
+          "id": "budget-4.swipe.3",
+          "text": "Желание и необходимость — это одно и то же",
+          "answer": false,
+          "ok": "Правильно! Необходимость — то, что действительно нужно. Желание — то, что хочется купить или получить.",
+          "bad": "Давай вспомним: то, что нам хочется, не всегда является необходимостью."
+        }
+      ]
+    }
+  ],
+  "savings-1": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 2, Урок 1",
+      "title": "Мечта и цель: в чём разница между ними?",
+      "body": "Что это за зверь эта ваша цель?",
+      "art": "@/assets/library/learning/lesson/purple-elephant-card.png",
+      "artLayout": "large-card",
+      "button": "Начать"
+    },
+    {
+      "kind": "story",
+      "title": "Простой пример:",
+      "body": "Можно мечтать о велосипеде. Но лучше поставить цель, допустим, накопить на него 10 000 ₽ к лету.",
+      "caption": "Так мечта превращается в конкретный план",
+      "art": "@/assets/library/learning/lesson/bicycle-hero.png",
+      "artLayout": "large-card",
+      "button": "Дальше"
+    },
+    {
+      "kind": "story",
+      "title": "Как понять, сколько нужно откладывать?",
+      "body": "Чаще всего нужно разделить стоимость покупки на количество месяцев до даты её приобретения.",
+      "button": "Дальше"
+    },
+    {
+      "kind": "story",
+      "title": "Всё просто!",
+      "body": "Если велосипед стоит 10 000 ₽, а купить его мы хотим через 10 месяцев, значит откладывать надо 1 000 ₽ в месяц.",
+      "art": "@/assets/library/learning/lesson/division.png",
+      "button": "Дальше"
+    },
+    {
+      "kind": "goal",
+      "title": "Давай поставим цель",
+      "body": "Выбери товар для Финни, на который ты бы хотел накопить. Внеси его в цели, чтобы откладывать и приближаться к покупке.",
+      "button": "Поставить цель"
+    }
+  ],
+  "savings-2": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 2, Урок 2",
+      "title": "Сформируй сбережения Финни",
+      "art": "@/assets/library/learning/lesson/bicycle-hero.png",
+      "button": "Начать"
+    },
+    {
+      "kind": "pick"
+    },
+    {
+      "kind": "weekly"
+    }
+  ],
+  "savings-3": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 2, Урок 3",
+      "title": "Рассортируй сбережения Финни",
+      "body": "Перетащи монеты 1, 3 и 5 в копилки с тем же числом. Чужая копилка монету не примет.",
+      "art": "@/assets/library/learning/lesson/save-piggies.png",
+      "button": "Начать"
+    },
+    {
+      "kind": "sort"
+    }
+  ],
+  "savings-4": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 2, Урок 4",
+      "title": "Финни приготовил карточки с утверждениями",
+      "body": "Реши, согласен ты с ними или нет.",
+      "art": "pet",
+      "marks": true,
+      "button": "Начать"
+    },
+    {
+      "kind": "swipe",
+      "cards": [
+        {
+          "id": "savings-4.swipe.1",
+          "text": "Накопления — это деньги, которые мы откладываем на будущую цель",
+          "answer": true,
+          "ok": "Правильно! Накопления помогают собрать деньги на будущую цель, например на велосипед.",
+          "bad": "Попробуй ещё раз! Накопления — это деньги, которые мы оставляем на будущее."
+        },
+        {
+          "id": "savings-4.swipe.2",
+          "text": "«Хочу что-нибудь купить» — это уже точная цель накопления.",
+          "answer": false,
+          "ok": "Верно! Точная цель называет покупку и нужную сумму.",
+          "bad": "Чтобы поставить точную цель, выбери покупку и узнай её цену."
+        },
+        {
+          "id": "savings-4.swipe.3",
+          "text": "Чтобы накопить большую сумму, можно откладывать понемногу",
+          "answer": true,
+          "ok": "Правильно! Даже небольшие суммы постепенно превращаются в большие накопления.",
+          "bad": "Давай вспомним: необязательно откладывать много сразу. Маленькие суммы тоже помогают накопить."
+        }
+      ]
+    }
+  ],
+  "payments-1": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 3, Урок 1",
+      "title": "Платежи и покупки: как не потратить лишнее?",
+      "art": "@/assets/library/learning/lesson/wallet.png",
+      "button": "Начать"
+    },
+    {
+      "kind": "story",
+      "title": "Покупка — это обмен денег на то, что тебе нужно",
+      "body": "Перед покупкой важно узнать цену и проверить, хватает ли тебе денег.",
+      "art": "@/assets/library/learning/lesson/hand-coins.png",
+      "button": "Дальше"
+    },
+    {
+      "kind": "story",
+      "title": "Простой пример",
+      "body": "Ты хочешь купить мороженое за 100. У тебя есть 150. После покупки останется 150 − 100 = 50. Так можно заранее понять, сколько денег останется.",
+      "art": "@/assets/library/learning/items/ice-cream.png",
+      "button": "Дальше"
+    },
+    {
+      "kind": "story",
+      "title": "Не забываем про сдачу",
+      "body": "Если заплатить больше, продавец возвращает сдачу.",
+      "art": "@/assets/library/learning/lesson/hand-coins.png",
+      "button": "Дальше"
+    },
+    {
+      "kind": "story",
+      "title": "Что происходит, когда ты платишь картой?",
+      "body": "На карте хранятся не сами деньги, а информация о твоём счёте в банке. Когда ты прикладываешь карту к терминалу, банк проверяет покупку и списывает нужную сумму со счёта.",
+      "art": "@/assets/library/learning/lesson/wallet.png",
+      "button": "Дальше"
+    },
+    {
+      "kind": "practice",
+      "id": "payments-1.practice.coins",
+      "question": "У Финни две монеты по 5 рублей и одна монета в 2 рубля. Сколько всего рублей у Финни?",
+      "expected": 12,
+      "hint": "Сложи номиналы трёх монет."
+    },
+    {
+      "kind": "practice",
+      "id": "payments-1.practice.basket",
+      "question": "Сок стоит 18 монет, булочка — 12. Сколько стоит весь завтрак?",
+      "expected": 30,
+      "hint": "Сложи цены сока и булочки."
+    },
+    {
+      "kind": "story",
+      "title": "Какую покупку может сделать Финни?",
+      "body": "У Финни 100 монет. Выбери покупки, на которые хватает, и посчитай, сколько монет останется.",
+      "button": "Начать"
+    },
+    {
+      "kind": "shop",
+      "title": "Выбери покупки",
+      "purseLabel": "Твой бюджет",
+      "purse": 100,
+      "items": [
+        {
+          "id": "icecream",
+          "label": "Мороженое",
+          "price": 30,
+          "image": "@/assets/library/learning/items/ice-cream.png",
+          "role": "want"
+        },
+        {
+          "id": "car",
+          "label": "Машинка",
+          "price": 120,
+          "image": "@/assets/library/learning/items/car.png",
+          "role": "want"
+        },
+        {
+          "id": "teddy",
+          "label": "Мишка",
+          "price": 70,
+          "image": "@/assets/library/learning/items/teddy.png",
+          "role": "want"
+        }
+      ],
+      "task": "balance"
+    }
+  ],
+  "payments-2": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 3, Урок 2",
+      "title": "Заплати за покупку",
+      "art": "@/assets/library/learning/lesson/roller-skates-card.png",
+      "artLayout": "large-card",
+      "button": "Начать"
+    },
+    {
+      "kind": "practice",
+      "id": "payments-2.practice.pairs",
+      "question": "У Финни четыре монеты по 2. Сколько монет номиналом 1 нужно для обмена на ту же сумму?",
+      "expected": 8,
+      "hint": "Сосчитай по два четыре раза."
+    },
+    {
+      "kind": "practice",
+      "id": "payments-2.practice.ticket",
+      "question": "Билет стоит 24 монеты. Финни дал кассиру 40. Сколько монет ему вернут?",
+      "expected": 16,
+      "hint": "Вычти цену билета из суммы оплаты."
+    },
+    {
+      "kind": "pay"
+    }
+  ],
+  "payments-3": [
+    {
+      "kind": "cover",
+      "kicker": "Глава 3, Урок 3",
+      "title": "Финни приготовил карточки с утверждениями",
+      "body": "Реши, согласен ты с ними или нет.",
+      "art": "pet",
+      "marks": true,
+      "button": "Начать"
+    },
+    {
+      "kind": "practice",
+      "id": "payments-3.practice.tickets",
+      "question": "Один билет стоит 15 монет. Сколько стоят три таких билета?",
+      "expected": 45,
+      "hint": "Сложи цену трёх билетов."
+    },
+    {
+      "kind": "practice",
+      "id": "payments-3.practice.balance",
+      "question": "В кошельке 60 монет. Финни купил книгу за 38. Сколько монет осталось?",
+      "expected": 22,
+      "hint": "Вычти цену книги из суммы в кошельке."
+    },
+    {
+      "kind": "swipe",
+      "cards": [
+        {
+          "id": "payments-3.swipe.1",
+          "text": "Перед покупкой полезно проверить цену товара",
+          "answer": true,
+          "ok": "Правильно! Перед покупкой полезно сверить цену с тем, сколько денег есть.",
+          "bad": "Попробуй ещё раз! Сначала посмотри на цену и сравни её с тем, сколько у тебя денег."
+        },
+        {
+          "id": "payments-3.swipe.2",
+          "text": "Билет стоит 30 монет. Если дать 50 монет, сдача составит 10 монет.",
+          "answer": false,
+          "ok": "Верно! Из 50 вычитаем 30. Кассир должен вернуть 20 монет.",
+          "bad": "Проверим сдачу: 50 минус 30 — это 20 монет."
+        },
+        {
+          "id": "payments-3.swipe.3",
+          "text": "Никому нельзя сообщать PIN-код своей банковской карты",
+          "answer": true,
+          "ok": "Правильно! PIN-код — секретная информация, которую нужно хранить в тайне.",
+          "bad": "Запомни: PIN-код нельзя сообщать другим людям."
+        }
+      ]
+    }
+  ]
+}

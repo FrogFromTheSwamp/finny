@@ -99,6 +99,7 @@ def load_content() -> Content:
                 scenario=t["scenario"],
             )
             for t in raw["tasks"]
+            if t["scenario"].get("purpose", "lesson") != "practice_only"
         ]
         lessons.append(Lesson(id=raw["id"], chapter=raw["chapter"], number=raw["number"], tasks=tasks))
     lessons.sort(key=lambda l: (CHAPTER_ORDER.index(l.chapter), l.number))

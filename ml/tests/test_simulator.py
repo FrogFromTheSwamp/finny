@@ -11,6 +11,7 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
+from finny_sim import content as sim_content  # noqa: E402
 from finny_sim.content import load_content, grade  # noqa: E402
 from finny_sim.simulate import simulate  # noqa: E402
 
@@ -18,6 +19,19 @@ from finny_sim.simulate import simulate  # noqa: E402
 def read(path: Path) -> list[dict]:
     with path.open(encoding="utf-8") as f:
         return list(csv.DictReader(f))
+
+
+def test_practice_only_excluded_from_lessons(monkeypatch: pytest.MonkeyPatch) -> None:
+    """На копии каталога убрать одну карточку и сохранить порядок остальных заданий."""
+    original = sim_content.load_json
+    catalog = original("lessons.json")
+    before = [task.id for task in load_content().tasks]
+    cards = next(lesson["tasks"] for lesson in catalog["lessons"] if lesson["id"] == "budget-4")
+    card = next(task for task in cards if task["id"] == "budget-4.swipe.1")
+    card["scenario"]["purpose"] = "practice_only"
+    monkeypatch.setattr(sim_content, "load_json", lambda name: catalog if name == "lessons.json" else original(name))
+    assert card["id"] in before
+    assert [task.id for task in load_content().tasks] == [task_id for task_id in before if task_id != card["id"]]
 
 
 @pytest.fixture(scope="module")

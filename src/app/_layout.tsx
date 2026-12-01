@@ -25,7 +25,6 @@ export default function RootLayout() {
   const modeHydrated = useHydrated(useAppModeStore);
   const parentHydrated = useHydrated(useParentSession);
   const parentLoggedIn = useParentSession((state) => !!state.refreshToken);
-  // У тех, кто ставил приложение до появления режимов, онбординг уже пройден — это ребёнок
   const mode = storedMode ?? (onboardingDone ? "child" : null);
   const [fontsLoaded] = useFonts({
     Inter_400Regular,
@@ -37,7 +36,6 @@ export default function RootLayout() {
   const ready =
     hydrated && gameHydrated && modeHydrated && parentHydrated && fontsLoaded;
 
-  // Регистрация на сервере — только когда ребёнок прошёл онбординг (есть имя и цвет питомца)
   useServerConnection(ready && mode === "child" && onboardingDone);
 
   useEffect(() => {
@@ -59,12 +57,10 @@ export default function RootLayout() {
         animationDuration: 220,
       }}
     >
-      {/* Новое устройство: выбор «ребёнок или взрослый» */}
       <Stack.Protected guard={mode === null}>
         <Stack.Screen name="who" />
       </Stack.Protected>
 
-      {/* Режим взрослого */}
       <Stack.Protected guard={mode === "parent" && !parentLoggedIn}>
         <Stack.Screen name="parent-auth" />
       </Stack.Protected>
@@ -73,7 +69,6 @@ export default function RootLayout() {
         <Stack.Screen name="family-link" />
       </Stack.Protected>
 
-      {/* Режим ребёнка */}
       <Stack.Protected guard={mode === "child" && !onboardingDone}>
         <Stack.Screen name="(onboarding)" />
       </Stack.Protected>

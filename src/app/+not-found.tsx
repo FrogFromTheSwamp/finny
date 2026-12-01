@@ -7,15 +7,12 @@ import { Stack, usePathname, useRouter } from 'expo-router';
 import { StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-// Страница 404: Expo Router показывает её для любого адреса,
-// которому не соответствует ни один файл в папке app/.
 export default function NotFoundScreen() {
   const router = useRouter();
   const pathname = usePathname();
   const color = (useProfileStore((s) => s.petColorId) || 'brown') as PetColorId;
 
   const goHome = () => {
-    // "/" — это app/index.tsx: он сам отправит на главную или в онбординг
     router.replace('/');
   };
 

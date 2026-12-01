@@ -4,7 +4,6 @@ import { useParentSession } from '@/api/parentSession';
 import { useAppModeStore } from '@/store/appModeStore';
 import { useProfileStore } from '@/store/profileStore';
 
-/** Стартовая точка: решает, какой экран показать, по режиму устройства. */
 export default function Index() {
   const onboardingDone = useProfileStore((state) => state.onboardingDone);
   const storedMode = useAppModeStore((state) => state.mode);

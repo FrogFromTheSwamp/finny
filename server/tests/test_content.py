@@ -18,17 +18,49 @@ def count(model) -> int:
 
 
 def test_seed_loads_everything():
+    catalog = json.loads((seed_content.CONTENT_DIR / "lessons.json").read_text(encoding="utf-8"))
+    assert sum(len(lesson["tasks"]) for lesson in catalog["lessons"]) == 58
+    assert sum(len(lesson.get("previous_versions", [])) for lesson in catalog["lessons"]) == 4
     seed()
     assert count(Competency) == 11
     assert count(CompetencyPrereq) == 9
     assert count(Lesson) == 11
-    assert count(Task) == 45  # 41 актуальное задание и 4 предыдущие версии
+    assert count(Task) == 62  # 58 актуальных заданий и 4 предыдущие версии
 
 
 def test_seed_can_run_twice():
     seed()
     seed()
-    assert count(Task) == 45  # 41 актуальное задание и 4 предыдущие версии
+    assert count(Task) == 62  # 58 актуальных заданий и 4 предыдущие версии
+
+
+def test_practice_only_tasks_after_repeated_seed() -> None:
+    """Сверить полный набор тренировочных заданий с утверждёнными навыками и уроками."""
+    expected = {
+        "budget-1.swipe.soap": "BUD-1",
+        "budget-1.swipe.pencilcase": "BUD-1",
+        "budget-2.swipe.shoelaces": "BUD-2",
+        "budget-2.swipe.bookmark": "BUD-2",
+        "budget-2.swipe.marble": "BUD-2",
+        "budget-4.swipe.weekplan": "BUD-3",
+        "budget-4.swipe.plancheck": "BUD-3",
+        "budget-3.swipe.chalk": "BUD-4",
+        "budget-3.swipe.ribbon": "BUD-4",
+        "budget-3.swipe.seeds": "BUD-4",
+        "payments-1.practice.fives": "PAY-3",
+        "savings-2.swipe.kite": "SAV-2",
+        "savings-2.swipe.puzzle": "SAV-2",
+        "savings-2.practice.weeks": "SAV-3",
+        "savings-2.practice.deposit": "SAV-3",
+        "payments-3.swipe.cardphoto": "SEC-1",
+        "payments-3.swipe.covercode": "SEC-1",
+    }
+    seed()
+    seed()
+    with SessionLocal() as db:
+        actual = {(task.id, task.version, task.lesson_id): task.competency_id
+                  for task in db.scalars(select(Task)) if task.scenario.get("purpose") == "practice_only"}
+    assert actual == {(key, 1, key.split(".")[0]): skill for key, skill in expected.items()}
 
 
 def test_every_task_has_a_grader():
